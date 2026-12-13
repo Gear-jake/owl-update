@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "app": "owl-launcher-android",
+  "version": "1.6.0",
+  "versionCode": 1006000999,
+  "channel": "stable",
+  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.0/OWL-1.6.0.apk",
+  "urls": [
+    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.0/OWL-1.6.0.apk"
+  ],
+  "size": 71541187,
+  "sha256": "e4d27ca3b330989e4dc5fee77887d7ad33e04363307a00942e6d25d10661daaa",
+  "releasedAt": "2026-12-13",
+  "publishedAt": 1797137592176,
+  "notes": "1.6.0：改用内置 loader 宿主游戏，不再修改游戏包。更新前请先备份（地图页备份存档、模组页备份模组），装好后在新版里点恢复即可回到正确位置。",
+  "history": [
+    {
+      "version": "1.6.0",
+      "versionCode": 1006000999,
+      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.0/OWL-1.6.0.apk",
+      "urls": [
+        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.0/OWL-1.6.0.apk"
+      ],
+      "size": 71541187,
+      "sha256": "e4d27ca3b330989e4dc5fee77887d7ad33e04363307a00942e6d25d10661daaa",
+      "date": "2026-12-13",
+      "publishedAt": 1797137592176,
+      "notes": "1.6.0：改用内置 loader 宿主游戏，不再修改游戏包。更新前请先备份（地图页备份存档、模组页备份模组），装好后在新版里点恢复即可回到正确位置。"
+    },
+    {
+      "version": "1.5.5",
+      "versionCode": 1005005999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.5/OWL-1.5.5.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.5/OWL-1.5.5.apk"
+      ],
+      "size": 8510729,
+      "sha256": "5e015dc525b458d71e93302df47cac82836c0f546e20b78c8a82d76a6586dee3",
+      "date": "2026-12-13",
+      "publishedAt": 1797136919315,
+      "notes": "更新到 1.5.5"
+    },
+    {
+      "version": "1.5.2",
+      "versionCode": 1005002999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk"
+      ],
+      "size": 8546726,
+      "sha256": "8844a7874b0018b269118bea22310c452fbc956ca8c6c900ccb4c44bdb36d988",
+      "date": "2026-12-08",
+      "publishedAt": 1796696266710,
+      "notes": "更新到 1.5.2"
+    },
+    {
+      "version": "1.5.1",
+      "versionCode": 1005001999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.1/OWL-1.5.1.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.1/OWL-1.5.1.apk"
+      ],
+      "size": 8546650,
+      "sha256": "7c3260f75d6846b3a4298045c410470f4ba5b6b1af814893546d7323edb0dd3c",
+      "date": "2026-12-08",
+      "publishedAt": 1796669144763,
+      "notes": "更新到 1.5.1"
+    },
+    {
+      "version": "1.5.0",
+      "versionCode": 1005000999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.0/OWL-1.5.0.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.0/OWL-1.5.0.apk"
+      ],
+      "size": 8545766,
+      "sha256": "cf3622a9f0d5495402b1d49166d376f8df02e88625a31b0c5569e5004bbfc355",
+      "date": "2026-12-07",
+      "publishedAt": 1796658367323,
+      "notes": "更新到 1.5.0"
+    },
+    {
+      "version": "1.4.5-beta3",
+      "versionCode": 1004005003,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta3/OWL-1.4.5-beta3.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta3/OWL-1.4.5-beta3.apk"
+      ],
+      "size": 8535398,
+      "sha256": "36888297ccab9e34240d398a32c8b05829f817244992f4412b8e01329dd63972",
+      "date": "2026-12-06",
+      "publishedAt": 1796553713823,
+      "notes": "1.4.5-beta3：强制实验模式（注入期补丁，装完模组直接可用）+星空社公告弹窗+NML状态判据修正+导入扫描Download/QQ；已注入过的游戏需重新注入"
+    },
+    {
+      "version": "1.4.5-beta2",
+      "versionCode": 1004005002,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta2/OWL-1.4.5-beta2.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta2/OWL-1.4.5-beta2.apk"
+      ],
+      "size": 8529874,
+      "sha256": "81768db914d5dcdf24fb37565c1cf47544293610fdf983b03f391bf3536d08b1",
+      "date": "2026-12-03",
+      "publishedAt": 1796273491807,
+      "notes": "1.4.5-beta2 · 修复下载 404（重要）\n\n【修复】\n· 游戏本体下载：源站 12-02 把 openlist 目录前缀从 /d/lz/ 换成 /d/yd/，旧链接全部 404。现在改为从源站 manifest 推导下载目录，前缀再变会自动跟上；历史残留链接自动改写。\n· 游戏索引拉取：索引响应没有 CORS 头，App 内 fetch 一直被挡，导致始终退回写死的旧地址（这就是「电脑能下、手机 404」的原因）。现改走原生 HTTP 通道。\n· 模组 / 地图下载遇到 404 会自动丢弃旧目录缓存、重拉最新链接重试；仍失败再换浏览器 UA 重试一次。\n\n【说明】\n· 装了 1.4.5-beta1 的用户下载全部不可用，请更新到本版。\n· 签名未变，可覆盖安装。"
+    },
+    {
+      "version": "1.4.5-beta1",
+      "versionCode": 1004005001,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta1/OWL-1.4.5-beta1.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta1/OWL-1.4.5-beta1.apk"
+      ],
+      "size": 8529550,
+      "sha256": "c24c47172ddd95e57b01cf4a0f70d4a86d4f7ffabf11cb49a17ea1e73bc0e35b",
+      "date": "2026-11-30",
+      "publishedAt": 1796047906109,
+      "notes": "1.4.5-beta1 · 测试版（请装完把问题反馈给作者）\n\n【新增】已安装模组可更新检测\n· 按 mod.json 的 GUID 匹配线上 version.guid（缺失才退回名字），本体/附属不会串味\n· 卡片显示「可更新 vX」，支持「只看可更新」和一键全部更新；详情面板同一份结论\n· 版本号按数字段比较（1.2.10 > 1.2.9）；线上写「(测试)」这类一律显示「无法判断」\n\n【修复】导入扫描覆盖 QQ 的两处下载位置\n· QQ 收到的包（Android/data/com.tencent.mobileqq/Tencent/QQfile_recv）与 QQ 浏览器默认下载目录（Download）都扫，并支持再往下一层子目录\n· 列表为空时会显示每个目录扫到几个包、哪个读不到及原因\n\n【已知】未做实机全量回归；版本号未变更为 beta 之外的任何东西。"
+    },
+    {
+      "version": "1.4.4",
+      "versionCode": 1004004999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.4/OWL-1.4.4.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.4/OWL-1.4.4.apk"
+      ],
+      "size": 8528206,
+      "sha256": "40e24ca05b188046f01f9bca6676413b666a3ad7c13baa66de8306fa93cda3e3",
+      "date": "2026-11-26",
+      "publishedAt": 1795629215789,
+      "notes": "1.4.4 · 一批「点了没反应」的修复 + 模组依赖显示 + NSFW 过滤\r\n\r\n【修了什么】\r\n· 备份：多用户 / 应用分身设备（真实存储根不是 emulated/0）上备份会直接失败且不给原因。现在按本机真实存储根落盘，公共 Download/OWL/backups 优先、应用私有目录兜底，失败会说明卡在哪。\r\n· 确认弹窗：所有「删除 / 恢复 / 覆盖」的二次确认在本机上从来没弹出来过（Android WebView 的 window.confirm 恒返回 false），按钮看着像坏的。现已改用应用内弹窗。\r\n· 从本地导入：应用分身设备上「选 zip / 选 APK」的目录列表是空的；删除临时文件也被误判越权。现在扫描目录、APK 选择、删除白名单都按真实存储根计算。\r\n· 桥：模组装入 / 启停 / 删除的桥方法名是旧版命名，调不通；已对齐。\r\n· readText / readBytes 补上路径改写，否则分身设备读不到 mod.json 与封面。\r\n\r\n【新功能】\r\n· 模组依赖：读 mod.json 的 Dependencies / OptionalDependencies（按 GUID 引用），卡片上提示缺几个必需依赖，详情里逐条列出已装 / 未安装 / 可选。\r\n· NSFW 过滤：带 NSFW 标记的模组不再出现在列表和搜索结果里（开关已移除）。\r\n· 更新检测：改为按发布时间判断，支持 1.4.4.1 / 1.4.4-fix1 这类补丁号；多来源都有候选时按时间选最新那一个。\r\n\r\n【清理】\r\n· 移除约 5300 行不可达代码（旧诊断面板、Rust 目录源、20 条前端从不调用的命令）。\r\n\r\n签名未变，可覆盖安装。"
+    },
+    {
+      "version": "1.4.3",
+      "versionCode": 1004003999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.3/OWL-1.4.3.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.3/OWL-1.4.3.apk"
+      ],
+      "size": 8522994,
+      "sha256": "81dc9aa5d174584558ebb8fe64b59b0f3f3f4478c47777d7e41e70b864de754d",
+      "date": "2026-11-23",
+      "publishedAt": 1795441356775,
+      "notes": "1.4.3 · 更新检测换成按发布时间判断 + 详情页排版修复。① 版本号现在支持四段（1.4.3.1）和 -fixN 写法；检查更新不再只比版本号字符串，而是比清单里的发布时间 —— 只要服务器上的包比本机这份新就会提示，同一天连发多版、甚至是补丁号都能正常收到。② 模组/地图详情页里，介绍特别长时会把下面的版本列表和下载按钮顶出屏幕，现在介绍自己滚动，版本和下载按钮始终可见。③ 1.4.2 的全部内容：下载完成却装不上（多用户/应用分身设备路径不对）、教程点「去这一页」后被误判为已完成、装完游戏自动安装模组加载器。签名未变，可覆盖安装。"
+    },
+    {
+      "version": "1.4.2",
+      "versionCode": 1004002999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.2/OWL-1.4.2.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.2/OWL-1.4.2.apk"
+      ],
+      "size": 8522810,
+      "sha256": "a1c81753c1e98183dfab9f7c420ddb7aebc6c239c1ad92daec4e11eb55ac0ae8",
+      "date": "2026-11-23",
+      "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
+    }
+  ],
+  "sig": "UOMDstpiMX/XJY+DNUWVQEL8m7wHb1APLny1nM3WAosZ70vEOqWyqt51noB8Qj2agPlHoQP+7AsGFY23uvMrkA3/5seKCyyQ+yghgQP2tANr1Uj9HoRW25OTrunQn9dOTNetHKokG/eU+1Uhe/ymaSGJSgaXLkVDd3y2pzNr1tFmzLyrEyJ8BBjxX6wYVKJSNQxw/ZZAAhMyzkJlNyKjQxlzLrBOWzpCssXjMGxafkWV6xK9sBzuiSYiqrQIPd8cafsPfZWWT6Prrlh4JLiLqN4OOIWs1lNoIYVBwuNtyfpU7lx0zrs7XWJrnEUFQ3pMcjoiNE7LCZYBHFHq+myeww=="
+}
