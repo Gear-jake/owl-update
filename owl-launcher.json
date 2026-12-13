@@ -12,7 +12,7 @@
   "sha256": "e4d27ca3b330989e4dc5fee77887d7ad33e04363307a00942e6d25d10661daaa",
   "releasedAt": "2026-12-13",
   "publishedAt": 1797137592176,
-  "notes": "1.6.0：改用内置 loader 宿主游戏，不再修改游戏包。更新前请先备份（地图页备份存档、模组页备份模组），装好后在新版里点恢复即可回到正确位置。",
+  "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。装好重开 OWL 后回到同样位置点【恢复】，新版会自动放回正确的游戏目录。没备份就升级，跨版本时旧数据可能对不上新目录结构。",
   "history": [
     {
       "version": "1.6.0",
@@ -25,7 +25,7 @@
       "sha256": "e4d27ca3b330989e4dc5fee77887d7ad33e04363307a00942e6d25d10661daaa",
       "date": "2026-12-13",
       "publishedAt": 1797137592176,
-      "notes": "1.6.0：改用内置 loader 宿主游戏，不再修改游戏包。更新前请先备份（地图页备份存档、模组页备份模组），装好后在新版里点恢复即可回到正确位置。"
+      "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。装好重开 OWL 后回到同样位置点【恢复】，新版会自动放回正确的游戏目录。没备份就升级，跨版本时旧数据可能对不上新目录结构。"
     },
     {
       "version": "1.5.5",
@@ -157,5 +157,5 @@
       "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "UOMDstpiMX/XJY+DNUWVQEL8m7wHb1APLny1nM3WAosZ70vEOqWyqt51noB8Qj2agPlHoQP+7AsGFY23uvMrkA3/5seKCyyQ+yghgQP2tANr1Uj9HoRW25OTrunQn9dOTNetHKokG/eU+1Uhe/ymaSGJSgaXLkVDd3y2pzNr1tFmzLyrEyJ8BBjxX6wYVKJSNQxw/ZZAAhMyzkJlNyKjQxlzLrBOWzpCssXjMGxafkWV6xK9sBzuiSYiqrQIPd8cafsPfZWWT6Prrlh4JLiLqN4OOIWs1lNoIYVBwuNtyfpU7lx0zrs7XWJrnEUFQ3pMcjoiNE7LCZYBHFHq+myeww=="
+  "sig": "NPMs5+paek+wphUlqI9Ou0dsNl/JgRp9M85uMl2ak8j3QT8BBhr55ulsoXu0fvL7WHFUzs7Q7xEHhVBmLcy1Izt6zLE+A37zNdLWWHrjnFncpLcPQYTQuXbXjJFdEJJhMJRLoTGWRGL0pMV2ZcI+zupRJyn7EnFbinY8QVHctEwszEG8t3+MaXp/x7BcMrW64wRhySbTMFAPbSzqO06effoeUilTLzlw4GRfoitZqcPkpP7HJMWyUp3wvfEfGLHlcB6URR2heQ+6nH98/EahZu32hF6h6/j3wkt4SUctRqplHzwTMnBmXU9TEJx6gSt6TxtVfl+rSoTq19gp82btxg=="
 }
