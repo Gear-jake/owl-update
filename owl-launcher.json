@@ -1,19 +1,32 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.1",
-  "versionCode": 1006001999,
+  "version": "1.6.2",
+  "versionCode": 1006002999,
   "channel": "stable",
-  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.1/OWL-1.6.1.apk",
+  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.2/OWL-1.6.2.apk",
   "urls": [
-    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.1/OWL-1.6.1.apk"
+    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.2/OWL-1.6.2.apk"
   ],
-  "size": 71541547,
-  "sha256": "7a883abfdb8f58585ff598c7f5f2cd0338c6d4217a7e1971f6861b9031525248",
+  "size": 71553715,
+  "sha256": "2dfc0ac866c5f98fe028b5a0958c5c2f06196f908ede742ee6f4580126b4cdf2",
   "releasedAt": "2026-12-13",
-  "publishedAt": 1797139999467,
-  "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。装好重开 OWL 后回到同样位置点【恢复】，新版会自动放回正确的游戏目录。1.6.1 修复：换过游戏包（原版↔mono）后点启动打不开的问题。",
+  "publishedAt": 1797148088807,
+  "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在【模组】页点【备份模组】，然后再点更新。1.6.2 修复：更新渠道断链（1.6.0/1.6.1 收不到更新）、启动时下载 libunity 到一半闪退。",
   "history": [
+    {
+      "version": "1.6.2",
+      "versionCode": 1006002999,
+      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.2/OWL-1.6.2.apk",
+      "urls": [
+        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.2/OWL-1.6.2.apk"
+      ],
+      "size": 71553715,
+      "sha256": "2dfc0ac866c5f98fe028b5a0958c5c2f06196f908ede742ee6f4580126b4cdf2",
+      "date": "2026-12-13",
+      "publishedAt": 1797148088807,
+      "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在【模组】页点【备份模组】，然后再点更新。1.6.2 修复：更新渠道断链（1.6.0/1.6.1 收不到更新）、启动时下载 libunity 到一半闪退。"
+    },
     {
       "version": "1.6.1",
       "versionCode": 1006001999,
@@ -170,5 +183,5 @@
       "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "CKTOyG59ekaCiaH06/ZJqsHolm2sG3/jvfexUkf4bjYI47LCRkKxjmS0KQ9tZ6GJIl3vfsG3CyIiUWckfX/3RffT3TbngGSvHsxf/QsZfmWfYkzaJaHiSh0RwEVcZhkcROOmkEjXI/AhrSoFR+vhDP2ZG0kd4x/T7U9reLC8SYiI+LjOI8btNfeTIOJmVKNnsF3nj+JnLH/bYGAhXRcs1vcq1cZzEV2RdOPqlm4bX/Jyu6rMTFDaJ3/HNwjIveNrVRB+Qj3NCxlfefD8Gevc7rzMqRpEg88f1YODbeQV4r9B68GpL73lgbkkMN5/ArGZ23AggkAlHQZDeY1SzemZPA=="
+  "sig": "JG/YPbv2r4mQjhUwC/TGYZ2novdeojrQM57+BPiWmTJ6MuP39ui53xz32/XavLPBH4NyEVo4AnDaH+zhCjT4w/rBxYbfJ0Wc1gqvdf6HAucRH0AdVUZfa2bozlDYkSbyVKRaJTGiFmQ0ETFUPu/PKhVztbHugm/H5hQTJ498nTYNR6q+i6jIpjSyWuYk5Af4f6HB4vFg7f+pO1TVQycjGF4rvN9Mwhq48ELyDPaLR50QfZXoMcqrRMXarm3t3gslRVqcuCkLNfyA0YILtjwaJ4dAIqaJuIXZCwgcK2JG6zgW83fXniqApwxYaL3oDpPnRK4w3ktwpP5a/FOcseRjIQ=="
 }
