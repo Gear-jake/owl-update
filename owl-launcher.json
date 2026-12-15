@@ -1,90 +1,19 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.5",
-  "versionCode": 1006005999,
+  "version": "1.5.2",
+  "versionCode": 1005002999,
   "channel": "stable",
-  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.5/OWL-1.6.5.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk",
   "urls": [
-    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.5/OWL-1.6.5.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk"
   ],
-  "size": 71637183,
-  "sha256": "7be93024b1286cd8c525ce124120e9a880e17f2567c0df756b0e35a230d9b252",
-  "releasedAt": "2026-12-15",
-  "publishedAt": 1797268699599,
-  "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。1.6.5：新增安全模式启动与资源缓存自动修复；修复相册被模组图片刷屏；下载断点续传/后台继续；打开目录改系统选择器；安装权限引导。",
+  "size": 8546726,
+  "sha256": "8844a7874b0018b269118bea22310c452fbc956ca8c6c900ccb4c44bdb36d988",
+  "releasedAt": null,
+  "publishedAt": 1796696266710,
+  "notes": "回滚：1.5.2 之后的版本已下架（存在启动闪退问题），线上只保留 1.5.2 及更早版本。",
   "history": [
-    {
-      "version": "1.6.5",
-      "versionCode": 1006005999,
-      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.5/OWL-1.6.5.apk",
-      "urls": [
-        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.5/OWL-1.6.5.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/owl1-6-5"
-      ],
-      "size": 71637183,
-      "sha256": "7be93024b1286cd8c525ce124120e9a880e17f2567c0df756b0e35a230d9b252",
-      "date": "2026-12-15",
-      "publishedAt": 1797268699599,
-      "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。1.6.5：新增安全模式启动与资源缓存自动修复；修复相册被模组图片刷屏；下载断点续传/后台继续；打开目录改系统选择器；安装权限引导。"
-    },
-    {
-      "version": "1.6.2",
-      "versionCode": 1006002999,
-      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.2/OWL-1.6.2.apk",
-      "urls": [
-        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.2/OWL-1.6.2.apk"
-      ],
-      "size": 71553715,
-      "sha256": "2dfc0ac866c5f98fe028b5a0958c5c2f06196f908ede742ee6f4580126b4cdf2",
-      "date": "2026-12-13",
-      "publishedAt": 1797148088807,
-      "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在【模组】页点【备份模组】，然后再点更新。1.6.2 修复：更新渠道断链（1.6.0/1.6.1 收不到更新）、启动时下载 libunity 到一半闪退。",
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/owl1-6-2"
-      ]
-    },
-    {
-      "version": "1.6.1",
-      "versionCode": 1006001999,
-      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.1/OWL-1.6.1.apk",
-      "urls": [
-        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.1/OWL-1.6.1.apk"
-      ],
-      "size": 71541547,
-      "sha256": "7a883abfdb8f58585ff598c7f5f2cd0338c6d4217a7e1971f6861b9031525248",
-      "date": "2026-12-13",
-      "publishedAt": 1797139999467,
-      "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。装好重开 OWL 后回到同样位置点【恢复】，新版会自动放回正确的游戏目录。1.6.1 修复：换过游戏包（原版↔mono）后点启动打不开的问题。"
-    },
-    {
-      "version": "1.6.0",
-      "versionCode": 1006000999,
-      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.0/OWL-1.6.0.apk",
-      "urls": [
-        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.0/OWL-1.6.0.apk"
-      ],
-      "size": 71541187,
-      "sha256": "e4d27ca3b330989e4dc5fee77887d7ad33e04363307a00942e6d25d10661daaa",
-      "date": "2026-12-13",
-      "publishedAt": 1797137592176,
-      "notes": "⚠️ 更新前一定要先备份！！！先在「地图」页点【备份存档】、在「模组」页点【备份模组】，然后再点更新。装好重开 OWL 后回到同样位置点【恢复】，新版会自动放回正确的游戏目录。没备份就升级，跨版本时旧数据可能对不上新目录结构。"
-    },
-    {
-      "version": "1.5.5",
-      "versionCode": 1005005999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.5/OWL-1.5.5.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.5/OWL-1.5.5.apk"
-      ],
-      "size": 8510729,
-      "sha256": "5e015dc525b458d71e93302df47cac82836c0f546e20b78c8a82d76a6586dee3",
-      "date": "2026-12-13",
-      "publishedAt": 1797136919315,
-      "notes": "更新到 1.5.5"
-    },
     {
       "version": "1.5.2",
       "versionCode": 1005002999,
@@ -202,8 +131,5 @@
       "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "bRsJhrB3inzSVBnQADpOpHHPwiWXuQOr4tfljx+Tq0bjECFtRW2SNMxEo+e2YyJOs2BUWXaYW0jIu1C4fW1uibbI9rZaHx1KTDwJ3yr4AJSbEbnx21y/EtkONtBoMfY2tqrMgt82NO65fp/7aRtURwfsE3l0rL2WLZDC5ftMkxeHlDPJCjRJbbsZXChvjMX9fx05QupAvBVBPYkvFkxjFryvD5sFrt8iGOpmVu8u5hfzYGpSzsoXf6cIvJTE2PFWVLlWyYrgnvMY26Dr4Zs2lqI5XibcayX49WdyZBTaYRbNfuHQ17ufnf2w7dM7K0eU0e6o5XSxgf7iLpwbXPlrcw==",
-  "altUrls": [
-    "https://wwbkb.lanzouu.com/owl1-6-5"
-  ]
+  "sig": "M0KYc0gYVzFj83wsbq8sqHWDNZCSjzaTp/eM+GSJFAnHSFmqeqZMSFiFAmvUBzfM6OAIaHw5mJk9dFeIHScJbQdR9Ir0PQl8QBuJSeUbWNhILBEqb7/ivgCcgLwFKBLFwOQhRK0sTy6FKcqZ7TumYKWrL6GsI5gxBYOLTgu9DQgkDg7iCoGauddOK28UdFy1+1mGvAQcxxOzWZnvzvCBT35PiArERegk78cyudGQ6I2UA/EEvaP7ZD71p+2FM/h0aRNGb8iRaxBN8GiQoh9kAnDCxaQuiplsioGx3+UcKbcSjtsE5GJ7Lz8exo0k3+1ge44poYzBNOl3lJAJ+HMApA=="
 }
