@@ -8,6 +8,9 @@
   "urls": [
     "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk"
   ],
+  "altUrls": [
+    "https://wwbkb.lanzouu.com/owl1-6-6"
+  ],
   "size": 71901627,
   "sha256": "57d9250cc4b8083a32b47284af7f221b68fe556f97c686c118c34930c2375f1a",
   "releasedAt": "2026-12-16",
@@ -20,6 +23,9 @@
       "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk",
       "urls": [
         "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/owl1-6-6"
       ],
       "size": 71901627,
       "sha256": "57d9250cc4b8083a32b47284af7f221b68fe556f97c686c118c34930c2375f1a",
@@ -144,5 +150,5 @@
       "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "euVFn1JTEHbDiaseRZDGr8Ln1cqbNC+azYq3F9le8Qzq0Ii9WfnsYQcMvfaStdtLGt+n1ivpeMjXaloZgB7Zl4rUE7ORTN9UDeh/jJWBQM8ugTW1I7BcmyXzlQk8PYpnSCXNK853sXr8rzc94VeuTlvI7Z3hLpnmm75CLpFJ8Wdjeegv4/V9ffAKoA7vi/s6QrlL4CE8lEwXxOhoJhJfEouzZeV/OgYA5Xh52374py20sx8LR8NqpEGbumVeyaLSmT7eHU6P2+637ufmSdTmbje/MG+/aXIErH8BJKPcltWXKwQ0axgEub95a3KK5yAiY76nL1FCj8hQC459cR1VQQ=="
+  "sig": "IcAq9o1xIE5eu1WsBvDbDQjhYKaNw1HzQdTZjOMgGPjQmcLJbovMdRDIr1nBRtCJlI9fwjFzdZylhN9zpdDy4N4OJvD5f8D+Verr0HiY2FdCsq4d+dodNON0HW/iqytD8wRD7ah9glGaFZffc6jZGt6+h6/n0xyTYktdLdvpuYO2wupR/B93w20+EM7pV3tJ6nSdp/VolBQmzn9OR/7QVeAb+6jdJSxElMNG7SC8OekUTy8VMdCmWVaKE0y2r0Ea8E8Ar2H8PbGCs4a487Tfb6YHyVY0Aqx5blw/hjPWmmawhBltLNvrHJ+8WtS8Eg9B39EX5ozXPVjBynYFqTTa7w=="
 }
