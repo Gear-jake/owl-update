@@ -1,19 +1,32 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.5.2",
-  "versionCode": 1005002999,
+  "version": "1.6.6",
+  "versionCode": 1006006999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk",
+  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk"
+    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk"
   ],
-  "size": 8546726,
-  "sha256": "8844a7874b0018b269118bea22310c452fbc956ca8c6c900ccb4c44bdb36d988",
-  "releasedAt": null,
-  "publishedAt": 1796696266710,
-  "notes": "回滚：1.5.2 之后的版本已下架（存在启动闪退问题），线上只保留 1.5.2 及更早版本。",
+  "size": 71901627,
+  "sha256": "57d9250cc4b8083a32b47284af7f221b68fe556f97c686c118c34930c2375f1a",
+  "releasedAt": "2026-12-16",
+  "publishedAt": 1797422877998,
+  "notes": "从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对。未确认备份可用前，请勿卸载或清除数据。\n\n1.6.6 使用宿主 Loader，修复部分 Android 16 启动闪退，改进 16 KB 内存页、Mono 运行时和缓存兼容性。支持桥版与宿主版 ZIP 迁移，新增恢复前自动备份、完整性校验和失败回滚。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」和「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。",
   "history": [
+    {
+      "version": "1.6.6",
+      "versionCode": 1006006999,
+      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk",
+      "urls": [
+        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk"
+      ],
+      "size": 71901627,
+      "sha256": "57d9250cc4b8083a32b47284af7f221b68fe556f97c686c118c34930c2375f1a",
+      "date": "2026-12-16",
+      "publishedAt": 1797422877998,
+      "notes": "从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对。未确认备份可用前，请勿卸载或清除数据。\n\n1.6.6 使用宿主 Loader，修复部分 Android 16 启动闪退，改进 16 KB 内存页、Mono 运行时和缓存兼容性。支持桥版与宿主版 ZIP 迁移，新增恢复前自动备份、完整性校验和失败回滚。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」和「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。"
+    },
     {
       "version": "1.5.2",
       "versionCode": 1005002999,
@@ -131,5 +144,5 @@
       "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "M0KYc0gYVzFj83wsbq8sqHWDNZCSjzaTp/eM+GSJFAnHSFmqeqZMSFiFAmvUBzfM6OAIaHw5mJk9dFeIHScJbQdR9Ir0PQl8QBuJSeUbWNhILBEqb7/ivgCcgLwFKBLFwOQhRK0sTy6FKcqZ7TumYKWrL6GsI5gxBYOLTgu9DQgkDg7iCoGauddOK28UdFy1+1mGvAQcxxOzWZnvzvCBT35PiArERegk78cyudGQ6I2UA/EEvaP7ZD71p+2FM/h0aRNGb8iRaxBN8GiQoh9kAnDCxaQuiplsioGx3+UcKbcSjtsE5GJ7Lz8exo0k3+1ge44poYzBNOl3lJAJ+HMApA=="
+  "sig": "euVFn1JTEHbDiaseRZDGr8Ln1cqbNC+azYq3F9le8Qzq0Ii9WfnsYQcMvfaStdtLGt+n1ivpeMjXaloZgB7Zl4rUE7ORTN9UDeh/jJWBQM8ugTW1I7BcmyXzlQk8PYpnSCXNK853sXr8rzc94VeuTlvI7Z3hLpnmm75CLpFJ8Wdjeegv4/V9ffAKoA7vi/s6QrlL4CE8lEwXxOhoJhJfEouzZeV/OgYA5Xh52374py20sx8LR8NqpEGbumVeyaLSmT7eHU6P2+637ufmSdTmbje/MG+/aXIErH8BJKPcltWXKwQ0axgEub95a3KK5yAiY76nL1FCj8hQC459cR1VQQ=="
 }
