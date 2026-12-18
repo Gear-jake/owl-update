@@ -8,6 +8,9 @@
   "urls": [
     "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk"
   ],
+  "altUrls": [
+    "https://wwbkb.lanzouu.com/owl1-6-7"
+  ],
   "size": 71901787,
   "sha256": "b8453ea7e9e9e088fb78fe994cb876fa164940b233cb4773bbb008d2de1d6a15",
   "releasedAt": "2026-12-19",
@@ -20,6 +23,9 @@
       "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk",
       "urls": [
         "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/owl1-6-7"
       ],
       "size": 71901787,
       "sha256": "b8453ea7e9e9e088fb78fe994cb876fa164940b233cb4773bbb008d2de1d6a15",
@@ -148,5 +154,5 @@
       "notes": "1.4.3 · 更新检测换成按发布时间判断 + 详情页排版修复。① 版本号现在支持四段（1.4.3.1）和 -fixN 写法；检查更新不再只比版本号字符串，而是比清单里的发布时间 —— 只要服务器上的包比本机这份新就会提示，同一天连发多版、甚至是补丁号都能正常收到。② 模组/地图详情页里，介绍特别长时会把下面的版本列表和下载按钮顶出屏幕，现在介绍自己滚动，版本和下载按钮始终可见。③ 1.4.2 的全部内容：下载完成却装不上（多用户/应用分身设备路径不对）、教程点「去这一页」后被误判为已完成、装完游戏自动安装模组加载器。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "NMvVNuV30KYIesLyjOFrUou4aXS4ELGjogjh/1j6irMyT5zFXiOGjG56QCOWAMEj8vtuwzFxmxA3mCtg837LMMl0I0FhvhEiz4WCOPxV0G4gNT7KJLIZNjFLkebSJu3Eg7wP7WJCTXOQpjY6WPnFxAc2njJW+A/4xsMEfsmFgUBIbctucRVBM6Vze3BoKNKeE5/QciBEoQbpBMLitZamMsZHdspwMhniwCkGIbg7n6hVHmjKCGpyxrr3qKgxtfn/AaVygac5yp76FurpOh/+fEGZKYkjOreO7Y+wqNwoNKaYDVGZj1zLZPc4xWNNxbyE8gYfAcMi7yt3fDzjBZp2+A=="
+  "sig": "EjAX60ro78llWzwL7V4OWerYlex4qBG1lsKmkg7HoVvPVBvqhCs+30IcsRtrETI0HeL23tgkfHHt+QiF/5si3Na+DpVtWPVFo1QuvRgEVPx0oM5PnpK/ZKHAr5x5cJpLDJdzGmy08xW+uccHAjr8B1/mwUFYtO7Qot1KfIEWicvnLkZy8rRT0xoO8V06fvedNm+tW+FWd0gZVF2qHpBN4e31IOLvi09B9D+MgEE0ER/nBIcyqygiywkod4lWLs8WXsPG4BtAiFIf4bhaeaKOGLKqDtV7nNJ8jT+G9Lk3PO9d8X40XM/zwozVnXH30VCaEsjpthIECd8HYiGIie8vFg=="
 }
