@@ -1,22 +1,32 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.6",
-  "versionCode": 1006006999,
+  "version": "1.6.7",
+  "versionCode": 1006007999,
   "channel": "stable",
-  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk",
+  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk",
   "urls": [
-    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.6/OWL-1.6.6.apk"
+    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk"
   ],
-  "altUrls": [
-    "https://wwbkb.lanzouu.com/owl1-6-6"
-  ],
-  "size": 71901627,
-  "sha256": "57d9250cc4b8083a32b47284af7f221b68fe556f97c686c118c34930c2375f1a",
-  "releasedAt": "2026-12-16",
-  "publishedAt": 1797422877998,
-  "notes": "从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对。未确认备份可用前，请勿卸载或清除数据。\n\n1.6.6 使用宿主 Loader，修复部分 Android 16 启动闪退，改进 16 KB 内存页、Mono 运行时和缓存兼容性。支持桥版与宿主版 ZIP 迁移，新增恢复前自动备份、完整性校验和失败回滚。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」和「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。",
+  "size": 71901787,
+  "sha256": "b8453ea7e9e9e088fb78fe994cb876fa164940b233cb4773bbb008d2de1d6a15",
+  "releasedAt": "2026-12-19",
+  "publishedAt": 1797609813125,
+  "notes": "修复安卓原生返回键和侧滑手势：子页面逐级返回上一页；首页点返回才退出 OWL。沿用 1.6.6 的 Loader、16 KB 内存页和备份恢复修复。\n\n从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对；确认备份可用前不要卸载旧游戏、旧版 OWL 或清除数据。新版备份只读取宿主目录。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。",
   "history": [
+    {
+      "version": "1.6.7",
+      "versionCode": 1006007999,
+      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk",
+      "urls": [
+        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk"
+      ],
+      "size": 71901787,
+      "sha256": "b8453ea7e9e9e088fb78fe994cb876fa164940b233cb4773bbb008d2de1d6a15",
+      "date": "2026-12-19",
+      "publishedAt": 1797609813125,
+      "notes": "修复安卓原生返回键和侧滑手势：子页面逐级返回上一页；首页点返回才退出 OWL。沿用 1.6.6 的 Loader、16 KB 内存页和备份恢复修复。\n\n从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对；确认备份可用前不要卸载旧游戏、旧版 OWL 或清除数据。新版备份只读取宿主目录。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。"
+    },
     {
       "version": "1.6.6",
       "versionCode": 1006006999,
@@ -136,19 +146,7 @@
       "date": "2026-11-23",
       "publishedAt": 1795441356775,
       "notes": "1.4.3 · 更新检测换成按发布时间判断 + 详情页排版修复。① 版本号现在支持四段（1.4.3.1）和 -fixN 写法；检查更新不再只比版本号字符串，而是比清单里的发布时间 —— 只要服务器上的包比本机这份新就会提示，同一天连发多版、甚至是补丁号都能正常收到。② 模组/地图详情页里，介绍特别长时会把下面的版本列表和下载按钮顶出屏幕，现在介绍自己滚动，版本和下载按钮始终可见。③ 1.4.2 的全部内容：下载完成却装不上（多用户/应用分身设备路径不对）、教程点「去这一页」后被误判为已完成、装完游戏自动安装模组加载器。签名未变，可覆盖安装。"
-    },
-    {
-      "version": "1.4.2",
-      "versionCode": 1004002999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.2/OWL-1.4.2.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.2/OWL-1.4.2.apk"
-      ],
-      "size": 8522810,
-      "sha256": "a1c81753c1e98183dfab9f7c420ddb7aebc6c239c1ad92daec4e11eb55ac0ae8",
-      "date": "2026-11-23",
-      "notes": "1.4.2 · 修「下载完成却装不上」和「教程被打断回不来」。① 装不上：1.4.0 起下载产物改放 Download/OWL，但路径写死成主用户空间；在多用户 / 应用分身 / 手机分身的设备上（真实存储根是 emulated/10 之类）文件会落到另一个空间，安装器按老路径找不到，只提示「APK 不存在或为空」。现在下载、安装、打开目录三处统一使用本机真实存储根，并且安装时采用下载器回报的真实路径。② 教程：以前点「去这一页」会被误判成教程已完成，后面几步永久消失，玩家以为引导坏了；现在跳页不结束引导，进度会记住，并出现「新手指引未完成 · 继续」入口，从断点接着讲。③ 装完游戏包后会自动检测并安装模组加载器，不用再自己跑去模组页点一次。④ 模组/地图开始显示下载量，可以按下载量排序。⑤ 统一客户端 UA 为 OWL-Launcher/版本号，便于识别。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "IcAq9o1xIE5eu1WsBvDbDQjhYKaNw1HzQdTZjOMgGPjQmcLJbovMdRDIr1nBRtCJlI9fwjFzdZylhN9zpdDy4N4OJvD5f8D+Verr0HiY2FdCsq4d+dodNON0HW/iqytD8wRD7ah9glGaFZffc6jZGt6+h6/n0xyTYktdLdvpuYO2wupR/B93w20+EM7pV3tJ6nSdp/VolBQmzn9OR/7QVeAb+6jdJSxElMNG7SC8OekUTy8VMdCmWVaKE0y2r0Ea8E8Ar2H8PbGCs4a487Tfb6YHyVY0Aqx5blw/hjPWmmawhBltLNvrHJ+8WtS8Eg9B39EX5ozXPVjBynYFqTTa7w=="
+  "sig": "NMvVNuV30KYIesLyjOFrUou4aXS4ELGjogjh/1j6irMyT5zFXiOGjG56QCOWAMEj8vtuwzFxmxA3mCtg837LMMl0I0FhvhEiz4WCOPxV0G4gNT7KJLIZNjFLkebSJu3Eg7wP7WJCTXOQpjY6WPnFxAc2njJW+A/4xsMEfsmFgUBIbctucRVBM6Vze3BoKNKeE5/QciBEoQbpBMLitZamMsZHdspwMhniwCkGIbg7n6hVHmjKCGpyxrr3qKgxtfn/AaVygac5yp76FurpOh/+fEGZKYkjOreO7Y+wqNwoNKaYDVGZj1zLZPc4xWNNxbyE8gYfAcMi7yt3fDzjBZp2+A=="
 }
