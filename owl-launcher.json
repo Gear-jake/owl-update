@@ -1,22 +1,32 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.7",
-  "versionCode": 1006007999,
+  "version": "1.6.8",
+  "versionCode": 1006008999,
   "channel": "stable",
-  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk",
+  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk",
   "urls": [
-    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk"
+    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk"
   ],
-  "altUrls": [
-    "https://wwbkb.lanzouu.com/owl1-6-7"
-  ],
-  "size": 71901787,
-  "sha256": "b8453ea7e9e9e088fb78fe994cb876fa164940b233cb4773bbb008d2de1d6a15",
+  "size": 71921795,
+  "sha256": "1fad029bc39931806c7d81a73e18f8da2348214edc813fd40064d5e02fa0f9a5",
   "releasedAt": "2026-12-19",
-  "publishedAt": 1797609813125,
-  "notes": "修复安卓原生返回键和侧滑手势：子页面逐级返回上一页；首页点返回才退出 OWL。沿用 1.6.6 的 Loader、16 KB 内存页和备份恢复修复。\n\n从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对；确认备份可用前不要卸载旧游戏、旧版 OWL 或清除数据。新版备份只读取宿主目录。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。",
+  "publishedAt": 1797675348839,
+  "notes": "优化原版游戏下载：在「游戏版本」中可手动测速、比较首包延迟和传输速度，也可自动选线。线路断流或持续低速时可切换备用线路。修复部分镜像暂停后从头重下、进度显示不准的问题，并对四个已核对的游戏版本增加整包校验。\n\n1.6.7 用户可直接覆盖安装。从 1.5.x 桥版迁移前，请先在旧版分别备份存档和模组，另存并核对两份 ZIP，确认备份可用前不要卸载或清除数据。",
   "history": [
+    {
+      "version": "1.6.8",
+      "versionCode": 1006008999,
+      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk",
+      "urls": [
+        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk"
+      ],
+      "size": 71921795,
+      "sha256": "1fad029bc39931806c7d81a73e18f8da2348214edc813fd40064d5e02fa0f9a5",
+      "date": "2026-12-19",
+      "publishedAt": 1797675348839,
+      "notes": "优化原版游戏下载：在「游戏版本」中可手动测速、比较首包延迟和传输速度，也可自动选线。线路断流或持续低速时可切换备用线路。修复部分镜像暂停后从头重下、进度显示不准的问题，并对四个已核对的游戏版本增加整包校验。\n\n1.6.7 用户可直接覆盖安装。从 1.5.x 桥版迁移前，请先在旧版分别备份存档和模组，另存并核对两份 ZIP，确认备份可用前不要卸载或清除数据。"
+    },
     {
       "version": "1.6.7",
       "versionCode": 1006007999,
@@ -139,20 +149,7 @@
       "date": "2026-11-26",
       "publishedAt": 1795629215789,
       "notes": "1.4.4 · 一批「点了没反应」的修复 + 模组依赖显示 + NSFW 过滤\r\n\r\n【修了什么】\r\n· 备份：多用户 / 应用分身设备（真实存储根不是 emulated/0）上备份会直接失败且不给原因。现在按本机真实存储根落盘，公共 Download/OWL/backups 优先、应用私有目录兜底，失败会说明卡在哪。\r\n· 确认弹窗：所有「删除 / 恢复 / 覆盖」的二次确认在本机上从来没弹出来过（Android WebView 的 window.confirm 恒返回 false），按钮看着像坏的。现已改用应用内弹窗。\r\n· 从本地导入：应用分身设备上「选 zip / 选 APK」的目录列表是空的；删除临时文件也被误判越权。现在扫描目录、APK 选择、删除白名单都按真实存储根计算。\r\n· 桥：模组装入 / 启停 / 删除的桥方法名是旧版命名，调不通；已对齐。\r\n· readText / readBytes 补上路径改写，否则分身设备读不到 mod.json 与封面。\r\n\r\n【新功能】\r\n· 模组依赖：读 mod.json 的 Dependencies / OptionalDependencies（按 GUID 引用），卡片上提示缺几个必需依赖，详情里逐条列出已装 / 未安装 / 可选。\r\n· NSFW 过滤：带 NSFW 标记的模组不再出现在列表和搜索结果里（开关已移除）。\r\n· 更新检测：改为按发布时间判断，支持 1.4.4.1 / 1.4.4-fix1 这类补丁号；多来源都有候选时按时间选最新那一个。\r\n\r\n【清理】\r\n· 移除约 5300 行不可达代码（旧诊断面板、Rust 目录源、20 条前端从不调用的命令）。\r\n\r\n签名未变，可覆盖安装。"
-    },
-    {
-      "version": "1.4.3",
-      "versionCode": 1004003999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.3/OWL-1.4.3.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.3/OWL-1.4.3.apk"
-      ],
-      "size": 8522994,
-      "sha256": "81dc9aa5d174584558ebb8fe64b59b0f3f3f4478c47777d7e41e70b864de754d",
-      "date": "2026-11-23",
-      "publishedAt": 1795441356775,
-      "notes": "1.4.3 · 更新检测换成按发布时间判断 + 详情页排版修复。① 版本号现在支持四段（1.4.3.1）和 -fixN 写法；检查更新不再只比版本号字符串，而是比清单里的发布时间 —— 只要服务器上的包比本机这份新就会提示，同一天连发多版、甚至是补丁号都能正常收到。② 模组/地图详情页里，介绍特别长时会把下面的版本列表和下载按钮顶出屏幕，现在介绍自己滚动，版本和下载按钮始终可见。③ 1.4.2 的全部内容：下载完成却装不上（多用户/应用分身设备路径不对）、教程点「去这一页」后被误判为已完成、装完游戏自动安装模组加载器。签名未变，可覆盖安装。"
     }
   ],
-  "sig": "EjAX60ro78llWzwL7V4OWerYlex4qBG1lsKmkg7HoVvPVBvqhCs+30IcsRtrETI0HeL23tgkfHHt+QiF/5si3Na+DpVtWPVFo1QuvRgEVPx0oM5PnpK/ZKHAr5x5cJpLDJdzGmy08xW+uccHAjr8B1/mwUFYtO7Qot1KfIEWicvnLkZy8rRT0xoO8V06fvedNm+tW+FWd0gZVF2qHpBN4e31IOLvi09B9D+MgEE0ER/nBIcyqygiywkod4lWLs8WXsPG4BtAiFIf4bhaeaKOGLKqDtV7nNJ8jT+G9Lk3PO9d8X40XM/zwozVnXH30VCaEsjpthIECd8HYiGIie8vFg=="
+  "sig": "Gy/hFhqrsSVDXZvFodHPYC1sNgMGp2UU0g1l/ZxLn4OWA4fqXoaPekZH7Y8tLWatMnmkuBLzaxRHT8d6i7IRK4unhXRtQnkimFGG7kHhvvzBlZO5VlLUwb+5lvqnOZmwYZ9bIwQbKTfyAdO1UWTuKAni64B10N9jlGMvMUyP2jzE8eS6pF8a1/GZfM0TQdbbexdFs+2zLRBgMZVhJonMR05mPV5tO8iqu6bmxiiw3fSvoKZSZt89UcBehsWzJ3IshX4+Uk+oZ4HdR8jWfiWTvtdZfQIDJ/guzZBPWTWGJAM0+M479DWw3DT7G0I9DWqaeQMT7/4DteEieBchB5DaNw=="
 }
