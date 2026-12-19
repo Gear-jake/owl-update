@@ -25,7 +25,10 @@
       "sha256": "1fad029bc39931806c7d81a73e18f8da2348214edc813fd40064d5e02fa0f9a5",
       "date": "2026-12-19",
       "publishedAt": 1797675348839,
-      "notes": "优化原版游戏下载：在「游戏版本」中可手动测速、比较首包延迟和传输速度，也可自动选线。线路断流或持续低速时可切换备用线路。修复部分镜像暂停后从头重下、进度显示不准的问题，并对四个已核对的游戏版本增加整包校验。\n\n1.6.7 用户可直接覆盖安装。从 1.5.x 桥版迁移前，请先在旧版分别备份存档和模组，另存并核对两份 ZIP，确认备份可用前不要卸载或清除数据。"
+      "notes": "优化原版游戏下载：在「游戏版本」中可手动测速、比较首包延迟和传输速度，也可自动选线。线路断流或持续低速时可切换备用线路。修复部分镜像暂停后从头重下、进度显示不准的问题，并对四个已核对的游戏版本增加整包校验。\n\n1.6.7 用户可直接覆盖安装。从 1.5.x 桥版迁移前，请先在旧版分别备份存档和模组，另存并核对两份 ZIP，确认备份可用前不要卸载或清除数据。",
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ]
     },
     {
       "version": "1.6.7",
@@ -151,5 +154,8 @@
       "notes": "1.4.4 · 一批「点了没反应」的修复 + 模组依赖显示 + NSFW 过滤\r\n\r\n【修了什么】\r\n· 备份：多用户 / 应用分身设备（真实存储根不是 emulated/0）上备份会直接失败且不给原因。现在按本机真实存储根落盘，公共 Download/OWL/backups 优先、应用私有目录兜底，失败会说明卡在哪。\r\n· 确认弹窗：所有「删除 / 恢复 / 覆盖」的二次确认在本机上从来没弹出来过（Android WebView 的 window.confirm 恒返回 false），按钮看着像坏的。现已改用应用内弹窗。\r\n· 从本地导入：应用分身设备上「选 zip / 选 APK」的目录列表是空的；删除临时文件也被误判越权。现在扫描目录、APK 选择、删除白名单都按真实存储根计算。\r\n· 桥：模组装入 / 启停 / 删除的桥方法名是旧版命名，调不通；已对齐。\r\n· readText / readBytes 补上路径改写，否则分身设备读不到 mod.json 与封面。\r\n\r\n【新功能】\r\n· 模组依赖：读 mod.json 的 Dependencies / OptionalDependencies（按 GUID 引用），卡片上提示缺几个必需依赖，详情里逐条列出已装 / 未安装 / 可选。\r\n· NSFW 过滤：带 NSFW 标记的模组不再出现在列表和搜索结果里（开关已移除）。\r\n· 更新检测：改为按发布时间判断，支持 1.4.4.1 / 1.4.4-fix1 这类补丁号；多来源都有候选时按时间选最新那一个。\r\n\r\n【清理】\r\n· 移除约 5300 行不可达代码（旧诊断面板、Rust 目录源、20 条前端从不调用的命令）。\r\n\r\n签名未变，可覆盖安装。"
     }
   ],
-  "sig": "Gy/hFhqrsSVDXZvFodHPYC1sNgMGp2UU0g1l/ZxLn4OWA4fqXoaPekZH7Y8tLWatMnmkuBLzaxRHT8d6i7IRK4unhXRtQnkimFGG7kHhvvzBlZO5VlLUwb+5lvqnOZmwYZ9bIwQbKTfyAdO1UWTuKAni64B10N9jlGMvMUyP2jzE8eS6pF8a1/GZfM0TQdbbexdFs+2zLRBgMZVhJonMR05mPV5tO8iqu6bmxiiw3fSvoKZSZt89UcBehsWzJ3IshX4+Uk+oZ4HdR8jWfiWTvtdZfQIDJ/guzZBPWTWGJAM0+M479DWw3DT7G0I9DWqaeQMT7/4DteEieBchB5DaNw=="
+  "altUrls": [
+    "https://wwbkb.lanzouu.com/s/owl"
+  ],
+  "sig": "SpunosBnwvo6YukAox1PA/EUI5TsYcY2aRMlBePVE0zhAJ7iS+2W2x35hRu6fdL4S0Iptz9HlgOAddLSQmmoXgvRYuCfNnMZSHhehjN9ie7wQkCpyTrUyH8AODAA1nRI0BK9X4r1Xt4i8OfwgJTAvKqzVGMj2eulHIRBnMNsqz4oQBCV5liIIh87eLemue/QCSPCl7IsKFvWaMxCNRQ0UGoRh4GqIWqpBWqV1LhyWXRgZF7byu2nlOvTSsj7pHiOIikL13x32F3xnLrk3zeC6ZGWiUq8M3Ia+XHPMtsDhOQwg9iYjPc0mvg3Eg5jhFpUQuZARr9P3E9xd8ohQK6BjQ=="
 }
