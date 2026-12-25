@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.12",
-  "versionCode": 1006012999,
+  "version": "1.6.13",
+  "versionCode": 1006013999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 71948007,
-  "sha256": "b16cdacbd34518b4364c6cdc97c5e5fc17ccd41c164f578ec731b33b67b228f0",
-  "releasedAt": "2026-12-25",
-  "publishedAt": 1798186596522,
-  "notes": "更新内容：修复 1.6.11 设置/关于页仍显示 1.6.10 的问题（1.6.11 打包时原生库未重编，内嵌前端停留在旧版本）。本版重新完整编译，内置版本号与 APK 版本统一为 1.6.12。包含独立在线下载页（模组/地图/游戏版本分开）、五项底部导航、多模组合集导入、本地图标/清理编译缓存、旧编译缓存失效、小服务器线路等全部更新。",
+  "size": 71953243,
+  "sha256": "db12c111c6ae61cc1dcd40c133bb6fefc5efd5cec6fa2b57b882644d9e0369ba",
+  "releasedAt": "2026-12-26",
+  "publishedAt": 1798221144469,
+  "notes": "更新内容：本地导入改用系统文件选择器；模组/地图增加「打开本地」，版本页打开统一虚拟工作根目录；模组名改读 mod.json 的 name 或 name_cz/cn/zh 中文本地化字段；地图仅 map.wbox/map.wbax/map.json 即完整，meta 缺失不再标残缺，移除月份徽标；封面缓存不再被当成下载任务，在线任务列表可收起/展开；同名本体/DLC 默认下载优先本体、安装目录与状态按 GUID 隔离防止覆盖；下载中心历史操作布局修复；NML 安装按钮改为黄色；NML 新增 Gitee 国内镜像（优先）并保留内容源/GitHub 兜底。",
   "history": [
+    {
+      "version": "1.6.13",
+      "versionCode": 1006013999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 71953243,
+      "sha256": "db12c111c6ae61cc1dcd40c133bb6fefc5efd5cec6fa2b57b882644d9e0369ba",
+      "date": "2026-12-26",
+      "publishedAt": 1798221144469,
+      "notes": "更新内容：本地导入改用系统文件选择器；模组/地图增加「打开本地」，版本页打开统一虚拟工作根目录；模组名改读 mod.json 的 name 或 name_cz/cn/zh 中文本地化字段；地图仅 map.wbox/map.wbax/map.json 即完整，meta 缺失不再标残缺，移除月份徽标；封面缓存不再被当成下载任务，在线任务列表可收起/展开；同名本体/DLC 默认下载优先本体、安装目录与状态按 GUID 隔离防止覆盖；下载中心历史操作布局修复；NML 安装按钮改为黄色；NML 新增 Gitee 国内镜像（优先）并保留内容源/GitHub 兜底。"
+    },
     {
       "version": "1.6.12",
       "versionCode": 1006012999,
@@ -154,20 +170,7 @@
       "date": "2026-12-08",
       "publishedAt": 1796669144763,
       "notes": "更新到 1.5.1"
-    },
-    {
-      "version": "1.5.0",
-      "versionCode": 1005000999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.0/OWL-1.5.0.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.0/OWL-1.5.0.apk"
-      ],
-      "size": 8545766,
-      "sha256": "cf3622a9f0d5495402b1d49166d376f8df02e88625a31b0c5569e5004bbfc355",
-      "date": "2026-12-07",
-      "publishedAt": 1796658367323,
-      "notes": "更新到 1.5.0"
     }
   ],
-  "sig": "ItrEB+jzWcrz3fF0czx7MzCSf1cwYpkfYtQ9juPNY3ip0kreDH6bdH/IOpZTMBXIUM/udBWN2BdUIbwanOwJRO8iBqI6yaYXCYDn9YYiz/4dvuPU4T0B/yzQAntKjUctdScEP94JWr+crA8t6IYoIfsvmTAMe86JhlZKq1lYAevpwBkU58/OeIOl5c0DPUmwB8/eXk2GIreYclO5JhSOUrv87oOt3lSdwhZTn8ArXySBMwVN/NUa5r3b7xOYzLilRaFuh09TOe0sfK+FQ+3M40mYnwKKrLWJHYXseYJYs3rUMkcsWRL2f2t8R3Eu8N7S+LTioP12P7tWnvH815Rp/Q=="
+  "sig": "ElDLBvqcrk+dSz0yB+nwvR9l0tEzU7RQl7Z9pbl84UcFiEDr6Is9dfnVPSCSQmCqTXvwP7uIzCT5sHBUSJPpZntQUq7KzWHe4Y+KzVRs7JXoflgXY07cQzcfj1dDGQbg89gku4FxNc3eYozpZyMj1J8h3ENBGddNFy/wySAZK3wCI+WsF4Vl3QLGtkDSHMHAlGsRUBy9DJalf6lttHiVwScBVOqGkSacF203kyQZ0Ms95dcX3Z576tbzIDtG/FpU4Q4GFaqi1k0rpo6G4zi/gDMx9MBS19N4qCCZXF06vBI9lShGc0raI+SdMwQPkaXJti5qSMYE96T4c05NAcdUpw=="
 }
