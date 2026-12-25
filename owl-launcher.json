@@ -1,19 +1,86 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.8",
-  "versionCode": 1006008999,
+  "version": "1.6.12",
+  "versionCode": 1006012999,
   "channel": "stable",
-  "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk",
   "urls": [
-    "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk"
   ],
-  "size": 71921795,
-  "sha256": "1fad029bc39931806c7d81a73e18f8da2348214edc813fd40064d5e02fa0f9a5",
-  "releasedAt": "2026-12-19",
-  "publishedAt": 1797675348839,
-  "notes": "优化原版游戏下载：在「游戏版本」中可手动测速、比较首包延迟和传输速度，也可自动选线。线路断流或持续低速时可切换备用线路。修复部分镜像暂停后从头重下、进度显示不准的问题，并对四个已核对的游戏版本增加整包校验。\n\n1.6.7 用户可直接覆盖安装。从 1.5.x 桥版迁移前，请先在旧版分别备份存档和模组，另存并核对两份 ZIP，确认备份可用前不要卸载或清除数据。",
+  "altUrls": [
+    "https://wwbkb.lanzouu.com/s/owl"
+  ],
+  "size": 71948007,
+  "sha256": "b16cdacbd34518b4364c6cdc97c5e5fc17ccd41c164f578ec731b33b67b228f0",
+  "releasedAt": "2026-12-25",
+  "publishedAt": 1798186596522,
+  "notes": "更新内容：修复 1.6.11 设置/关于页仍显示 1.6.10 的问题（1.6.11 打包时原生库未重编，内嵌前端停留在旧版本）。本版重新完整编译，内置版本号与 APK 版本统一为 1.6.12。包含独立在线下载页（模组/地图/游戏版本分开）、五项底部导航、多模组合集导入、本地图标/清理编译缓存、旧编译缓存失效、小服务器线路等全部更新。",
   "history": [
+    {
+      "version": "1.6.12",
+      "versionCode": 1006012999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 71948007,
+      "sha256": "b16cdacbd34518b4364c6cdc97c5e5fc17ccd41c164f578ec731b33b67b228f0",
+      "date": "2026-12-25",
+      "publishedAt": 1798186596522,
+      "notes": "更新内容：修复 1.6.11 设置/关于页仍显示 1.6.10 的问题（1.6.11 打包时原生库未重编，内嵌前端停留在旧版本）。本版重新完整编译，内置版本号与 APK 版本统一为 1.6.12。包含独立在线下载页（模组/地图/游戏版本分开）、五项底部导航、多模组合集导入、本地图标/清理编译缓存、旧编译缓存失效、小服务器线路等全部更新。"
+    },
+    {
+      "version": "1.6.11",
+      "versionCode": 1006011999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.11/OWL-1.6.11.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.11/OWL-1.6.11.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 71948171,
+      "sha256": "5b54995078b269253f8ca4d900c71d0e42406b4eab4274aeb9a5b602c0f22daf",
+      "date": "2026-12-25",
+      "publishedAt": 1798182036502,
+      "notes": "更新内容：新增独立「在线下载」页，模组、地图、游戏版本分开显示与下载；底部转盘改为「版本 / 模组 / 地图 / 设置 / 启动」五项胶囊底栏，版本、模组、地图页统一提供本地导入、在线下载、打开目录、刷新；支持多模组合集包全部导入、读取 mod.json 本地图标、单模组清理编译缓存，并修复删除或覆盖模组后旧编译缓存残留；新增小服务器 sm1 / sm1_api2 线路。"
+    },
+    {
+      "version": "1.6.10",
+      "versionCode": 1006010999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.10/OWL-1.6.10.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.10/OWL-1.6.10.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 71931067,
+      "sha256": "4f47982f46d7476935d5ae955f650565026ab8b2bbd04ddf59a357419b8b0dc5",
+      "date": "2026-12-21",
+      "publishedAt": 1797865841249,
+      "notes": "首次启动解包提速约 2 倍（多线程复制 Unity 数据）；启动等待界面显示实时进度、已等待时间和后台日志。"
+    },
+    {
+      "version": "1.6.9",
+      "versionCode": 1006009999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.9/OWL-1.6.9.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.9/OWL-1.6.9.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 71928919,
+      "sha256": "8dfafbf6eac3ca3daa4232643bb277c5bda437b1433b81f20cb1c8e69337018e",
+      "date": "2026-12-21",
+      "publishedAt": 1797862940962,
+      "notes": "启动等待界面显示实时进度、已等待时间和后台日志；加载器环境检测更准确（缺少 NML 会标红并引导安装）；安全模式残留目录自动恢复。"
+    },
     {
       "version": "1.6.8",
       "versionCode": 1006008999,
@@ -100,62 +167,7 @@
       "date": "2026-12-07",
       "publishedAt": 1796658367323,
       "notes": "更新到 1.5.0"
-    },
-    {
-      "version": "1.4.5-beta3",
-      "versionCode": 1004005003,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta3/OWL-1.4.5-beta3.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta3/OWL-1.4.5-beta3.apk"
-      ],
-      "size": 8535398,
-      "sha256": "36888297ccab9e34240d398a32c8b05829f817244992f4412b8e01329dd63972",
-      "date": "2026-12-06",
-      "publishedAt": 1796553713823,
-      "notes": "1.4.5-beta3：强制实验模式（注入期补丁，装完模组直接可用）+星空社公告弹窗+NML状态判据修正+导入扫描Download/QQ；已注入过的游戏需重新注入"
-    },
-    {
-      "version": "1.4.5-beta2",
-      "versionCode": 1004005002,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta2/OWL-1.4.5-beta2.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta2/OWL-1.4.5-beta2.apk"
-      ],
-      "size": 8529874,
-      "sha256": "81768db914d5dcdf24fb37565c1cf47544293610fdf983b03f391bf3536d08b1",
-      "date": "2026-12-03",
-      "publishedAt": 1796273491807,
-      "notes": "1.4.5-beta2 · 修复下载 404（重要）\n\n【修复】\n· 游戏本体下载：源站 12-02 把 openlist 目录前缀从 /d/lz/ 换成 /d/yd/，旧链接全部 404。现在改为从源站 manifest 推导下载目录，前缀再变会自动跟上；历史残留链接自动改写。\n· 游戏索引拉取：索引响应没有 CORS 头，App 内 fetch 一直被挡，导致始终退回写死的旧地址（这就是「电脑能下、手机 404」的原因）。现改走原生 HTTP 通道。\n· 模组 / 地图下载遇到 404 会自动丢弃旧目录缓存、重拉最新链接重试；仍失败再换浏览器 UA 重试一次。\n\n【说明】\n· 装了 1.4.5-beta1 的用户下载全部不可用，请更新到本版。\n· 签名未变，可覆盖安装。"
-    },
-    {
-      "version": "1.4.5-beta1",
-      "versionCode": 1004005001,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta1/OWL-1.4.5-beta1.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.5-beta1/OWL-1.4.5-beta1.apk"
-      ],
-      "size": 8529550,
-      "sha256": "c24c47172ddd95e57b01cf4a0f70d4a86d4f7ffabf11cb49a17ea1e73bc0e35b",
-      "date": "2026-11-30",
-      "publishedAt": 1796047906109,
-      "notes": "1.4.5-beta1 · 测试版（请装完把问题反馈给作者）\n\n【新增】已安装模组可更新检测\n· 按 mod.json 的 GUID 匹配线上 version.guid（缺失才退回名字），本体/附属不会串味\n· 卡片显示「可更新 vX」，支持「只看可更新」和一键全部更新；详情面板同一份结论\n· 版本号按数字段比较（1.2.10 > 1.2.9）；线上写「(测试)」这类一律显示「无法判断」\n\n【修复】导入扫描覆盖 QQ 的两处下载位置\n· QQ 收到的包（Android/data/com.tencent.mobileqq/Tencent/QQfile_recv）与 QQ 浏览器默认下载目录（Download）都扫，并支持再往下一层子目录\n· 列表为空时会显示每个目录扫到几个包、哪个读不到及原因\n\n【已知】未做实机全量回归；版本号未变更为 beta 之外的任何东西。"
-    },
-    {
-      "version": "1.4.4",
-      "versionCode": 1004004999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.4/OWL-1.4.4.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.4.4/OWL-1.4.4.apk"
-      ],
-      "size": 8528206,
-      "sha256": "40e24ca05b188046f01f9bca6676413b666a3ad7c13baa66de8306fa93cda3e3",
-      "date": "2026-11-26",
-      "publishedAt": 1795629215789,
-      "notes": "1.4.4 · 一批「点了没反应」的修复 + 模组依赖显示 + NSFW 过滤\r\n\r\n【修了什么】\r\n· 备份：多用户 / 应用分身设备（真实存储根不是 emulated/0）上备份会直接失败且不给原因。现在按本机真实存储根落盘，公共 Download/OWL/backups 优先、应用私有目录兜底，失败会说明卡在哪。\r\n· 确认弹窗：所有「删除 / 恢复 / 覆盖」的二次确认在本机上从来没弹出来过（Android WebView 的 window.confirm 恒返回 false），按钮看着像坏的。现已改用应用内弹窗。\r\n· 从本地导入：应用分身设备上「选 zip / 选 APK」的目录列表是空的；删除临时文件也被误判越权。现在扫描目录、APK 选择、删除白名单都按真实存储根计算。\r\n· 桥：模组装入 / 启停 / 删除的桥方法名是旧版命名，调不通；已对齐。\r\n· readText / readBytes 补上路径改写，否则分身设备读不到 mod.json 与封面。\r\n\r\n【新功能】\r\n· 模组依赖：读 mod.json 的 Dependencies / OptionalDependencies（按 GUID 引用），卡片上提示缺几个必需依赖，详情里逐条列出已装 / 未安装 / 可选。\r\n· NSFW 过滤：带 NSFW 标记的模组不再出现在列表和搜索结果里（开关已移除）。\r\n· 更新检测：改为按发布时间判断，支持 1.4.4.1 / 1.4.4-fix1 这类补丁号；多来源都有候选时按时间选最新那一个。\r\n\r\n【清理】\r\n· 移除约 5300 行不可达代码（旧诊断面板、Rust 目录源、20 条前端从不调用的命令）。\r\n\r\n签名未变，可覆盖安装。"
     }
   ],
-  "altUrls": [
-    "https://wwbkb.lanzouu.com/s/owl"
-  ],
-  "sig": "SpunosBnwvo6YukAox1PA/EUI5TsYcY2aRMlBePVE0zhAJ7iS+2W2x35hRu6fdL4S0Iptz9HlgOAddLSQmmoXgvRYuCfNnMZSHhehjN9ie7wQkCpyTrUyH8AODAA1nRI0BK9X4r1Xt4i8OfwgJTAvKqzVGMj2eulHIRBnMNsqz4oQBCV5liIIh87eLemue/QCSPCl7IsKFvWaMxCNRQ0UGoRh4GqIWqpBWqV1LhyWXRgZF7byu2nlOvTSsj7pHiOIikL13x32F3xnLrk3zeC6ZGWiUq8M3Ia+XHPMtsDhOQwg9iYjPc0mvg3Eg5jhFpUQuZARr9P3E9xd8ohQK6BjQ=="
+  "sig": "ItrEB+jzWcrz3fF0czx7MzCSf1cwYpkfYtQ9juPNY3ip0kreDH6bdH/IOpZTMBXIUM/udBWN2BdUIbwanOwJRO8iBqI6yaYXCYDn9YYiz/4dvuPU4T0B/yzQAntKjUctdScEP94JWr+crA8t6IYoIfsvmTAMe86JhlZKq1lYAevpwBkU58/OeIOl5c0DPUmwB8/eXk2GIreYclO5JhSOUrv87oOt3lSdwhZTn8ArXySBMwVN/NUa5r3b7xOYzLilRaFuh09TOe0sfK+FQ+3M40mYnwKKrLWJHYXseYJYs3rUMkcsWRL2f2t8R3Eu8N7S+LTioP12P7tWnvH815Rp/Q=="
 }
