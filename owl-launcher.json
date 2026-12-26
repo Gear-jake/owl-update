@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.13",
-  "versionCode": 1006013999,
+  "version": "1.6.14",
+  "versionCode": 1006014999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 71953243,
-  "sha256": "db12c111c6ae61cc1dcd40c133bb6fefc5efd5cec6fa2b57b882644d9e0369ba",
+  "size": 71957055,
+  "sha256": "2ba182899e98e44fba3623e8845c72ba72bfd681a58739ad9ce7d268fb17396a",
   "releasedAt": "2026-12-26",
-  "publishedAt": 1798221144469,
-  "notes": "更新内容：本地导入改用系统文件选择器；模组/地图增加「打开本地」，版本页打开统一虚拟工作根目录；模组名改读 mod.json 的 name 或 name_cz/cn/zh 中文本地化字段；地图仅 map.wbox/map.wbax/map.json 即完整，meta 缺失不再标残缺，移除月份徽标；封面缓存不再被当成下载任务，在线任务列表可收起/展开；同名本体/DLC 默认下载优先本体、安装目录与状态按 GUID 隔离防止覆盖；下载中心历史操作布局修复；NML 安装按钮改为黄色；NML 新增 Gitee 国内镜像（优先）并保留内容源/GitHub 兜底。",
+  "publishedAt": 1798265110477,
+  "notes": "更新内容：在线内容不再显示/手动切换下载源，每次加载或刷新自动并发测速全部启用源并选最快线路下载；打开本地改为应用内明确文件管理器列表，支持 MT 管理器（打开文件位置）、Google 文件、小米/OPPO/一加/realme/vivo/华为/荣耀等已安装管理器（各家专用 Intent）；修复 Google 文件跳到父目录/Download、「更多打开方式…」因 ClipData 授权异常而无反应的问题。",
   "history": [
+    {
+      "version": "1.6.14",
+      "versionCode": 1006014999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 71957055,
+      "sha256": "2ba182899e98e44fba3623e8845c72ba72bfd681a58739ad9ce7d268fb17396a",
+      "date": "2026-12-26",
+      "publishedAt": 1798265110477,
+      "notes": "更新内容：在线内容不再显示/手动切换下载源，每次加载或刷新自动并发测速全部启用源并选最快线路下载；打开本地改为应用内明确文件管理器列表，支持 MT 管理器（打开文件位置）、Google 文件、小米/OPPO/一加/realme/vivo/华为/荣耀等已安装管理器（各家专用 Intent）；修复 Google 文件跳到父目录/Download、「更多打开方式…」因 ClipData 授权异常而无反应的问题。"
+    },
     {
       "version": "1.6.13",
       "versionCode": 1006013999,
@@ -157,20 +173,7 @@
       "date": "2026-12-08",
       "publishedAt": 1796696266710,
       "notes": "更新到 1.5.2"
-    },
-    {
-      "version": "1.5.1",
-      "versionCode": 1005001999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.1/OWL-1.5.1.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.1/OWL-1.5.1.apk"
-      ],
-      "size": 8546650,
-      "sha256": "7c3260f75d6846b3a4298045c410470f4ba5b6b1af814893546d7323edb0dd3c",
-      "date": "2026-12-08",
-      "publishedAt": 1796669144763,
-      "notes": "更新到 1.5.1"
     }
   ],
-  "sig": "ElDLBvqcrk+dSz0yB+nwvR9l0tEzU7RQl7Z9pbl84UcFiEDr6Is9dfnVPSCSQmCqTXvwP7uIzCT5sHBUSJPpZntQUq7KzWHe4Y+KzVRs7JXoflgXY07cQzcfj1dDGQbg89gku4FxNc3eYozpZyMj1J8h3ENBGddNFy/wySAZK3wCI+WsF4Vl3QLGtkDSHMHAlGsRUBy9DJalf6lttHiVwScBVOqGkSacF203kyQZ0Ms95dcX3Z576tbzIDtG/FpU4Q4GFaqi1k0rpo6G4zi/gDMx9MBS19N4qCCZXF06vBI9lShGc0raI+SdMwQPkaXJti5qSMYE96T4c05NAcdUpw=="
+  "sig": "UtWgjaHKoe1ymYenIoRBqpNNKexfAdZmw+o4PfHOaXpnz351LKFA3cZprnppb3RMFS9wyhHsxD8YKNJrExje4xD9v9O2SuJRvyiVK41pr4V5TS5eq/hOGLjqhJ/DNt1Vgw3Z5IoY0GjPon3MZA5WklOkx0vBIPQkOsWF61fWV4+qX1/mUrx9oc+lf5CviWWTDkrA2fekMwheT9jajQfYB7wwQsaKUW4iog3BUf1AK+1PVcUg5995HBcgA+iTFSjOomBL0gTCmWeR6TaKc0sJUwhYIRvYoY/B87U9NU1GdaNDVWsxQWvNFa9iel8TFWzW33N+BpPw4mvZ7eRTwafyiA=="
 }
