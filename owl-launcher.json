@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.6.14",
-  "versionCode": 1006014999,
+  "version": "1.7.0",
+  "versionCode": 1007000999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.0/OWL-1.7.0.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.0/OWL-1.7.0.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 71957055,
-  "sha256": "2ba182899e98e44fba3623e8845c72ba72bfd681a58739ad9ce7d268fb17396a",
-  "releasedAt": "2026-12-26",
-  "publishedAt": 1798265110477,
-  "notes": "更新内容：在线内容不再显示/手动切换下载源，每次加载或刷新自动并发测速全部启用源并选最快线路下载；打开本地改为应用内明确文件管理器列表，支持 MT 管理器（打开文件位置）、Google 文件、小米/OPPO/一加/realme/vivo/华为/荣耀等已安装管理器（各家专用 Intent）；修复 Google 文件跳到父目录/Download、「更多打开方式…」因 ClipData 授权异常而无反应的问题。",
+  "size": 47053484,
+  "sha256": "1449f735afaaee79ff0dff3be17db88ac61b8fc721a586df3f8dd3e46f6cc9d1",
+  "releasedAt": "2026-12-28",
+  "publishedAt": 1798453029738,
+  "notes": "1.7.0：版本页模组加载器卡片新增「强制打开实验模式」开关（默认开启，可关闭后在游戏内自行管理）；修复诊断 asset_read 误报并新增结论速览（Experimental 自动开启、启动路径、NML 状态等）；全新 1.7.0 新手教程视频（首页、版本页、模组、三列地图相册、诊断、下载中心）。",
   "history": [
+    {
+      "version": "1.7.0",
+      "versionCode": 1007000999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.0/OWL-1.7.0.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.0/OWL-1.7.0.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 47053484,
+      "sha256": "1449f735afaaee79ff0dff3be17db88ac61b8fc721a586df3f8dd3e46f6cc9d1",
+      "date": "2026-12-28",
+      "publishedAt": 1798453029738,
+      "notes": "1.7.0：版本页模组加载器卡片新增「强制打开实验模式」开关（默认开启，可关闭后在游戏内自行管理）；修复诊断 asset_read 误报并新增结论速览（Experimental 自动开启、启动路径、NML 状态等）；全新 1.7.0 新手教程视频（首页、版本页、模组、三列地图相册、诊断、下载中心）。"
+    },
     {
       "version": "1.6.14",
       "versionCode": 1006014999,
@@ -160,20 +176,7 @@
       "date": "2026-12-16",
       "publishedAt": 1797422877998,
       "notes": "从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对。未确认备份可用前，请勿卸载或清除数据。\n\n1.6.6 使用宿主 Loader，修复部分 Android 16 启动闪退，改进 16 KB 内存页、Mono 运行时和缓存兼容性。支持桥版与宿主版 ZIP 迁移，新增恢复前自动备份、完整性校验和失败回滚。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」和「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。"
-    },
-    {
-      "version": "1.5.2",
-      "versionCode": 1005002999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.5.2/OWL-1.5.2.apk"
-      ],
-      "size": 8546726,
-      "sha256": "8844a7874b0018b269118bea22310c452fbc956ca8c6c900ccb4c44bdb36d988",
-      "date": "2026-12-08",
-      "publishedAt": 1796696266710,
-      "notes": "更新到 1.5.2"
     }
   ],
-  "sig": "UtWgjaHKoe1ymYenIoRBqpNNKexfAdZmw+o4PfHOaXpnz351LKFA3cZprnppb3RMFS9wyhHsxD8YKNJrExje4xD9v9O2SuJRvyiVK41pr4V5TS5eq/hOGLjqhJ/DNt1Vgw3Z5IoY0GjPon3MZA5WklOkx0vBIPQkOsWF61fWV4+qX1/mUrx9oc+lf5CviWWTDkrA2fekMwheT9jajQfYB7wwQsaKUW4iog3BUf1AK+1PVcUg5995HBcgA+iTFSjOomBL0gTCmWeR6TaKc0sJUwhYIRvYoY/B87U9NU1GdaNDVWsxQWvNFa9iel8TFWzW33N+BpPw4mvZ7eRTwafyiA=="
+  "sig": "PZJIsvMLj8FS3MWOVz0k+1zxgBELhKPOsvn46WZzS6GMEnpJCNVHJmW9ANZf0DAWLpPOX2iTFdqhg5eqCRzyZDoIzTyS4lAnkViM5nA3cgIxUmOZidyZqWxo4CJiR5RuUrF8/3zF/nFdQOvPZRmgYIm5mNJHVNE0jRW70rfheo6wkS3AE3HLbAW1a8oET6gH8AJi8q2lhGx2NfhROmjAf+6SHl+6F8607NqxKVoEEBhox9uvVG53enBrm0nnBUVFs6BsLwMcevJ2eKMD1F/eqSxbsW0vaAsmiCnjca05cDMlJVcn+1xg2i+dnDL7qAFndyZb9Fzl2V8azOH1WY8wBA=="
 }
