@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.7.1",
-  "versionCode": 1007001999,
+  "version": "1.7.2",
+  "versionCode": 1007002999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.1/OWL-1.7.1.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.2/OWL-1.7.2.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.1/OWL-1.7.1.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.2/OWL-1.7.2.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 47059656,
-  "sha256": "eb0250b21226c53fdbd93cd2b7d18a3351fb87c3bf130acce608610b4dc5dcbe",
-  "releasedAt": "2026-12-28",
-  "publishedAt": 1798472562919,
-  "notes": "1.7.1：设置界面重做为 7 个可折叠分组卡片（常规与引导 / 外观与主题 / 下载与更新 / 内容源与网络 / 存储与清理 / 诊断与日志 / 使用统计），默认仅展开「常规与引导」，保留全部原有功能；模组页与地图页新增「清理缓存」，只清理可重建的编译产物 / 封面缓存，保留模组、存档、预览原图与备份；「仅 Wi-Fi 下载」开关现在会持久化保存。",
+  "size": 47071332,
+  "sha256": "dfe444b9519a52a70453a10f8c73488f226a9afa7f230644db54cc456fc293ff",
+  "releasedAt": "2026-12-29",
+  "publishedAt": 1798478783318,
+  "notes": "1.7.2：修复删除模组/回收站/备用目录残留导致 NML 仍显示；自动清理 NML 孤儿编译产物/记录/配置并把未管理备用副本移入安全回收站；同步修复启停/批量/清缓存 NML 状态；r13 的缓存清理开关、设置页重做等。",
   "history": [
+    {
+      "version": "1.7.2",
+      "versionCode": 1007002999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.2/OWL-1.7.2.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.2/OWL-1.7.2.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 47071332,
+      "sha256": "dfe444b9519a52a70453a10f8c73488f226a9afa7f230644db54cc456fc293ff",
+      "date": "2026-12-29",
+      "publishedAt": 1798478783318,
+      "notes": "1.7.2：修复删除模组/回收站/备用目录残留导致 NML 仍显示；自动清理 NML 孤儿编译产物/记录/配置并把未管理备用副本移入安全回收站；同步修复启停/批量/清缓存 NML 状态；r13 的缓存清理开关、设置页重做等。"
+    },
     {
       "version": "1.7.1",
       "versionCode": 1007001999,
@@ -160,23 +176,7 @@
       "altUrls": [
         "https://wwbkb.lanzouu.com/s/owl"
       ]
-    },
-    {
-      "version": "1.6.7",
-      "versionCode": 1006007999,
-      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk",
-      "urls": [
-        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.7/OWL-1.6.7.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/owl1-6-7"
-      ],
-      "size": 71901787,
-      "sha256": "b8453ea7e9e9e088fb78fe994cb876fa164940b233cb4773bbb008d2de1d6a15",
-      "date": "2026-12-19",
-      "publishedAt": 1797609813125,
-      "notes": "修复安卓原生返回键和侧滑手势：子页面逐级返回上一页；首页点返回才退出 OWL。沿用 1.6.6 的 Loader、16 KB 内存页和备份恢复修复。\n\n从 1.5.x 桥版升级前，请先退出游戏，在旧版 OWL 分别备份存档和模组，将两份 ZIP 另存到电脑或其他设备并核对；确认备份可用前不要卸载旧游戏、旧版 OWL 或清除数据。新版备份只读取宿主目录。\n\n升级后先核对现有数据。需要迁移时，在「存档管理」「模组管理」的「备份与恢复」中分别选择对应 ZIP 恢复。同路径文件会被覆盖。"
     }
   ],
-  "sig": "R4HIhXm4zh9BU1kHkYpdSAGc8pG0e5b7GY5IGUw3fBR5af6jS71jKXRBtlAzJEsTdubbc+IDUcWlDQQmbcX0ynH6dAW1GR/K1PMajyp1CiX1m65VF+Rekcoqe7gXQ9pmrBAJWMemK28Xmlkkp+XWVT8vzDh/eC2Rjk+Ps414A200+lqsCp+26jl7/vBJvG2v9/ThsafNxuWoUEv4jfdnC5dyYeKgZ/bQb1xeugj2PaTJLezxtnHaHWFHpKCOsMYamuu2FT4B1coZ7e1OJdSLWoK4Fx5pp4/Vi4oKaS+SgGy/La6whKOsvJuBerWhclt7cBn8U0RcwsHRKTdUVVxu3g=="
+  "sig": "LRlw7cCetRBzdgQsBpJ7+czDYvhviyK2fP3awQo4/tybHUKA73JpOq/cCv1fW2xhsTbHwc3xHYCZdC3T1vuBVGVwP2I+Snacz7rtN/REm19ZeexpUTtBibxcYSC49ROV1MTLavG1QqQq/eGlhUCLZoOjil0UK/VUGT+ej6YZZdwgqEqj483lKp6TW2hbcs5Wnu/pzJekMpJFlYiFR2WAaHJpHCbL6F5EJgXOpFwVR5VD8SDrpDbzLzylDTgRwKVPKbea9TS9g0JESgQb7uSYadVJcRRUp7AhdO1zr08j+0fKtJm9RyP3OpqhCcKh+QvWDh2/EcnJ1Vv7+KP4ggUPAg=="
 }
