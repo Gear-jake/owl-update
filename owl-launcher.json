@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.7.2",
-  "versionCode": 1007002999,
+  "version": "1.7.3",
+  "versionCode": 1007003999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.2/OWL-1.7.2.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.3/OWL-1.7.3.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.2/OWL-1.7.2.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.3/OWL-1.7.3.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 47071332,
-  "sha256": "dfe444b9519a52a70453a10f8c73488f226a9afa7f230644db54cc456fc293ff",
+  "size": 47084372,
+  "sha256": "3c1e27eecdb76c3e65feaa9b8e53dbba0d38bfb7bec444686227251ff475ba06",
   "releasedAt": "2026-12-29",
-  "publishedAt": 1798478783318,
-  "notes": "1.7.2：修复删除模组/回收站/备用目录残留导致 NML 仍显示；自动清理 NML 孤儿编译产物/记录/配置并把未管理备用副本移入安全回收站；同步修复启停/批量/清缓存 NML 状态；r13 的缓存清理开关、设置页重做等。",
+  "publishedAt": 1798559436136,
+  "notes": "1.7.3：新增独立「回收站」页面，支持逐条恢复、彻底删除与整桶清空（模组回收站保留上限 50 条，重名恢复自动加后缀）；修复正常模组误入回收站，并恢复旧版本误移条目；关于页赞助名单支持展开/收起；在线下载全类型移除游戏版本限制；首页游戏运行中禁用启动按钮；下载中心下载与安装合并为同一行并完善操作；模组/地图刷新移至右上角；游戏运行中允许导入模组与地图；纯图片地图全屏预览；以及此前 r13/r14/r15 系列修复与教程视频。",
   "history": [
+    {
+      "version": "1.7.3",
+      "versionCode": 1007003999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.3/OWL-1.7.3.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.3/OWL-1.7.3.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 47084372,
+      "sha256": "3c1e27eecdb76c3e65feaa9b8e53dbba0d38bfb7bec444686227251ff475ba06",
+      "date": "2026-12-29",
+      "publishedAt": 1798559436136,
+      "notes": "1.7.3：新增独立「回收站」页面，支持逐条恢复、彻底删除与整桶清空（模组回收站保留上限 50 条，重名恢复自动加后缀）；修复正常模组误入回收站，并恢复旧版本误移条目；关于页赞助名单支持展开/收起；在线下载全类型移除游戏版本限制；首页游戏运行中禁用启动按钮；下载中心下载与安装合并为同一行并完善操作；模组/地图刷新移至右上角；游戏运行中允许导入模组与地图；纯图片地图全屏预览；以及此前 r13/r14/r15 系列修复与教程视频。"
+    },
     {
       "version": "1.7.2",
       "versionCode": 1007002999,
@@ -160,23 +176,7 @@
       "date": "2026-12-21",
       "publishedAt": 1797862940962,
       "notes": "启动等待界面显示实时进度、已等待时间和后台日志；加载器环境检测更准确（缺少 NML 会标红并引导安装）；安全模式残留目录自动恢复。"
-    },
-    {
-      "version": "1.6.8",
-      "versionCode": 1006008999,
-      "url": "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk",
-      "urls": [
-        "https://github.com/Gear-jake/owl-update/releases/download/v1.6.8/OWL-1.6.8.apk"
-      ],
-      "size": 71921795,
-      "sha256": "1fad029bc39931806c7d81a73e18f8da2348214edc813fd40064d5e02fa0f9a5",
-      "date": "2026-12-19",
-      "publishedAt": 1797675348839,
-      "notes": "优化原版游戏下载：在「游戏版本」中可手动测速、比较首包延迟和传输速度，也可自动选线。线路断流或持续低速时可切换备用线路。修复部分镜像暂停后从头重下、进度显示不准的问题，并对四个已核对的游戏版本增加整包校验。\n\n1.6.7 用户可直接覆盖安装。从 1.5.x 桥版迁移前，请先在旧版分别备份存档和模组，另存并核对两份 ZIP，确认备份可用前不要卸载或清除数据。",
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ]
     }
   ],
-  "sig": "LRlw7cCetRBzdgQsBpJ7+czDYvhviyK2fP3awQo4/tybHUKA73JpOq/cCv1fW2xhsTbHwc3xHYCZdC3T1vuBVGVwP2I+Snacz7rtN/REm19ZeexpUTtBibxcYSC49ROV1MTLavG1QqQq/eGlhUCLZoOjil0UK/VUGT+ej6YZZdwgqEqj483lKp6TW2hbcs5Wnu/pzJekMpJFlYiFR2WAaHJpHCbL6F5EJgXOpFwVR5VD8SDrpDbzLzylDTgRwKVPKbea9TS9g0JESgQb7uSYadVJcRRUp7AhdO1zr08j+0fKtJm9RyP3OpqhCcKh+QvWDh2/EcnJ1Vv7+KP4ggUPAg=="
+  "sig": "crCFSkFX6eQgcyt/RAXBL+tE+1sEGJ4FA7JLYDUJYOZ2l6AdfUBhvWtxLw7OX6EaBwj83XCDOQAuBKnD+8zuTEMPo+Rb3oaenOv0M0ijRknqguVdnG+oyPNOhvr/7Ppg0JAsDNv1eGNxRVjONFIkccIHrHEqlQNC0AIfcVFX0AQuWy3kbglIOzqJ1C8Zyt7ZCCuSI8LA0Z7m6H9PVtkQtAYi/UwW3wpTixJ4SWzgIpkdilh4zj36PTEax8I6VEhYuGttY1MBSHBMt4/ujvHlwTeqtOvkYd1UR4Gbc69tnV3NLvmJYGj+4wqckF5G4hSFkeD/kEbqcTCe9lq4FHsQbw=="
 }
