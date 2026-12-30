@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.7.3",
-  "versionCode": 1007003999,
+  "version": "1.7.4",
+  "versionCode": 1007004999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.3/OWL-1.7.3.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.4/OWL-1.7.4.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.3/OWL-1.7.3.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.4/OWL-1.7.4.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 47084372,
-  "sha256": "3c1e27eecdb76c3e65feaa9b8e53dbba0d38bfb7bec444686227251ff475ba06",
-  "releasedAt": "2026-12-29",
-  "publishedAt": 1798559436136,
-  "notes": "1.7.3：新增独立「回收站」页面，支持逐条恢复、彻底删除与整桶清空（模组回收站保留上限 50 条，重名恢复自动加后缀）；修复正常模组误入回收站，并恢复旧版本误移条目；关于页赞助名单支持展开/收起；在线下载全类型移除游戏版本限制；首页游戏运行中禁用启动按钮；下载中心下载与安装合并为同一行并完善操作；模组/地图刷新移至右上角；游戏运行中允许导入模组与地图；纯图片地图全屏预览；以及此前 r13/r14/r15 系列修复与教程视频。",
+  "size": 46986016,
+  "sha256": "332b5f9f5aa01d9d525106f8ad7bf7c0d829e580173242e9b8c03d5714e4e352",
+  "releasedAt": "2026-12-30",
+  "publishedAt": 1798631702820,
+  "notes": "1.7.4：全新 37.1 秒 9 分镜新手教程视频；独立回收站页（逐条恢复 / 彻底删除 / 整桶清空，重名自动后缀，保留上限 50）；在线资源双列卡片、取消分页改为滑底自动加载；在线地图列表 / 详情头图 / 版本缩略图纯图片全屏预览；在线下载页与下载中心新增「回到顶部」悬浮按钮；以及下载中心合并行、右上角刷新、运行中禁用启动、全类型在线下载等此前全部改动。",
   "history": [
+    {
+      "version": "1.7.4",
+      "versionCode": 1007004999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.4/OWL-1.7.4.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.4/OWL-1.7.4.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 46986016,
+      "sha256": "332b5f9f5aa01d9d525106f8ad7bf7c0d829e580173242e9b8c03d5714e4e352",
+      "date": "2026-12-30",
+      "publishedAt": 1798631702820,
+      "notes": "1.7.4：全新 37.1 秒 9 分镜新手教程视频；独立回收站页（逐条恢复 / 彻底删除 / 整桶清空，重名自动后缀，保留上限 50）；在线资源双列卡片、取消分页改为滑底自动加载；在线地图列表 / 详情头图 / 版本缩略图纯图片全屏预览；在线下载页与下载中心新增「回到顶部」悬浮按钮；以及下载中心合并行、右上角刷新、运行中禁用启动、全类型在线下载等此前全部改动。"
+    },
     {
       "version": "1.7.3",
       "versionCode": 1007003999,
@@ -160,23 +176,7 @@
       "date": "2026-12-21",
       "publishedAt": 1797865841249,
       "notes": "首次启动解包提速约 2 倍（多线程复制 Unity 数据）；启动等待界面显示实时进度、已等待时间和后台日志。"
-    },
-    {
-      "version": "1.6.9",
-      "versionCode": 1006009999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.9/OWL-1.6.9.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.9/OWL-1.6.9.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 71928919,
-      "sha256": "8dfafbf6eac3ca3daa4232643bb277c5bda437b1433b81f20cb1c8e69337018e",
-      "date": "2026-12-21",
-      "publishedAt": 1797862940962,
-      "notes": "启动等待界面显示实时进度、已等待时间和后台日志；加载器环境检测更准确（缺少 NML 会标红并引导安装）；安全模式残留目录自动恢复。"
     }
   ],
-  "sig": "crCFSkFX6eQgcyt/RAXBL+tE+1sEGJ4FA7JLYDUJYOZ2l6AdfUBhvWtxLw7OX6EaBwj83XCDOQAuBKnD+8zuTEMPo+Rb3oaenOv0M0ijRknqguVdnG+oyPNOhvr/7Ppg0JAsDNv1eGNxRVjONFIkccIHrHEqlQNC0AIfcVFX0AQuWy3kbglIOzqJ1C8Zyt7ZCCuSI8LA0Z7m6H9PVtkQtAYi/UwW3wpTixJ4SWzgIpkdilh4zj36PTEax8I6VEhYuGttY1MBSHBMt4/ujvHlwTeqtOvkYd1UR4Gbc69tnV3NLvmJYGj+4wqckF5G4hSFkeD/kEbqcTCe9lq4FHsQbw=="
+  "sig": "G7ZiPkwDlUxP5m2lPOyaniINPZc3GxuqZCmjvxEDNH8OW2cNRzqjrp3OrXCj2QcZ1Xqviv1UFUcO8DgOGwlR1O4VKZSdLl4y0X4J4HiYcvq3RyGtjpaxzRUhdOuAMQf5dglyUH94JZcUDoh2B4GIqXqvtwuxm+LsELVt3rdtBb0Ihn7ieSfOAjkO3cWL+TrORNVh020i9cdkl8lxURn4mhL8zNWmR/jhk0TC/IiPYJx+8FdFggzYFsJezvn8/XRb9NVE/qAgB7UtjqCldM5xDNFkKS8nAFiCorSSMZhIJLEIleHpqLT/4m58fMNpIEyfVB22U34OQQkNITVI8cVWig=="
 }
