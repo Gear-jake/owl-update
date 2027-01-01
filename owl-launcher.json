@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "app": "owl-launcher-android",
-  "version": "1.7.4",
-  "versionCode": 1007004999,
+  "version": "1.7.5",
+  "versionCode": 1007005999,
   "channel": "stable",
-  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.4/OWL-1.7.4.apk",
+  "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.5/OWL-1.7.5.apk",
   "urls": [
-    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.4/OWL-1.7.4.apk"
+    "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.5/OWL-1.7.5.apk"
   ],
   "altUrls": [
     "https://wwbkb.lanzouu.com/s/owl"
   ],
-  "size": 46986016,
-  "sha256": "332b5f9f5aa01d9d525106f8ad7bf7c0d829e580173242e9b8c03d5714e4e352",
-  "releasedAt": "2026-12-30",
-  "publishedAt": 1798631702820,
-  "notes": "1.7.4：全新 37.1 秒 9 分镜新手教程视频；独立回收站页（逐条恢复 / 彻底删除 / 整桶清空，重名自动后缀，保留上限 50）；在线资源双列卡片、取消分页改为滑底自动加载；在线地图列表 / 详情头图 / 版本缩略图纯图片全屏预览；在线下载页与下载中心新增「回到顶部」悬浮按钮；以及下载中心合并行、右上角刷新、运行中禁用启动、全类型在线下载等此前全部改动。",
+  "size": 50647532,
+  "sha256": "54de67be51aca530d0b17ce6691f80011ad092ed2c8245ec3b5ddad89ec0344d",
+  "releasedAt": "2027-01-01",
+  "publishedAt": 1798818268708,
+  "notes": "$notes = '1.7.5：6 分 32 秒、12 章 73 步详细教程 + 自研 −10/+10/播放暂停/进度条控制条（修复 seek）；首页「观看应用使用讲解」；环境状态 8 项失败解决方案与动作按钮；电脑版 2.4.2 对齐（.owl 整合包、槽位移动互换、地图工具保存/导入、前置框架分组推荐、公告重开/放大、图文速览）；NML 折叠移模组页；底栏启动/版本换序；设置页重做与关于入口；下载量修复、在线双列触底加载、纯图预览、回到顶部、独立回收站等全部累计改动。'",
   "history": [
+    {
+      "version": "1.7.5",
+      "versionCode": 1007005999,
+      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.5/OWL-1.7.5.apk",
+      "urls": [
+        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.5/OWL-1.7.5.apk"
+      ],
+      "altUrls": [
+        "https://wwbkb.lanzouu.com/s/owl"
+      ],
+      "size": 50647532,
+      "sha256": "54de67be51aca530d0b17ce6691f80011ad092ed2c8245ec3b5ddad89ec0344d",
+      "date": "2027-01-01",
+      "publishedAt": 1798818268708,
+      "notes": "$notes = '1.7.5：6 分 32 秒、12 章 73 步详细教程 + 自研 −10/+10/播放暂停/进度条控制条（修复 seek）；首页「观看应用使用讲解」；环境状态 8 项失败解决方案与动作按钮；电脑版 2.4.2 对齐（.owl 整合包、槽位移动互换、地图工具保存/导入、前置框架分组推荐、公告重开/放大、图文速览）；NML 折叠移模组页；底栏启动/版本换序；设置页重做与关于入口；下载量修复、在线双列触底加载、纯图预览、回到顶部、独立回收站等全部累计改动。'"
+    },
     {
       "version": "1.7.4",
       "versionCode": 1007004999,
@@ -64,119 +80,7 @@
       "date": "2026-12-29",
       "publishedAt": 1798478783318,
       "notes": "1.7.2：修复删除模组/回收站/备用目录残留导致 NML 仍显示；自动清理 NML 孤儿编译产物/记录/配置并把未管理备用副本移入安全回收站；同步修复启停/批量/清缓存 NML 状态；r13 的缓存清理开关、设置页重做等。"
-    },
-    {
-      "version": "1.7.1",
-      "versionCode": 1007001999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.1/OWL-1.7.1.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.1/OWL-1.7.1.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 47059656,
-      "sha256": "eb0250b21226c53fdbd93cd2b7d18a3351fb87c3bf130acce608610b4dc5dcbe",
-      "date": "2026-12-28",
-      "publishedAt": 1798472562919,
-      "notes": "1.7.1：设置界面重做为 7 个可折叠分组卡片（常规与引导 / 外观与主题 / 下载与更新 / 内容源与网络 / 存储与清理 / 诊断与日志 / 使用统计），默认仅展开「常规与引导」，保留全部原有功能；模组页与地图页新增「清理缓存」，只清理可重建的编译产物 / 封面缓存，保留模组、存档、预览原图与备份；「仅 Wi-Fi 下载」开关现在会持久化保存。"
-    },
-    {
-      "version": "1.7.0",
-      "versionCode": 1007000999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.0/OWL-1.7.0.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.7.0/OWL-1.7.0.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 47053484,
-      "sha256": "1449f735afaaee79ff0dff3be17db88ac61b8fc721a586df3f8dd3e46f6cc9d1",
-      "date": "2026-12-28",
-      "publishedAt": 1798453029738,
-      "notes": "1.7.0：版本页模组加载器卡片新增「强制打开实验模式」开关（默认开启，可关闭后在游戏内自行管理）；修复诊断 asset_read 误报并新增结论速览（Experimental 自动开启、启动路径、NML 状态等）；全新 1.7.0 新手教程视频（首页、版本页、模组、三列地图相册、诊断、下载中心）。"
-    },
-    {
-      "version": "1.6.14",
-      "versionCode": 1006014999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.14/OWL-1.6.14.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 71957055,
-      "sha256": "2ba182899e98e44fba3623e8845c72ba72bfd681a58739ad9ce7d268fb17396a",
-      "date": "2026-12-26",
-      "publishedAt": 1798265110477,
-      "notes": "更新内容：在线内容不再显示/手动切换下载源，每次加载或刷新自动并发测速全部启用源并选最快线路下载；打开本地改为应用内明确文件管理器列表，支持 MT 管理器（打开文件位置）、Google 文件、小米/OPPO/一加/realme/vivo/华为/荣耀等已安装管理器（各家专用 Intent）；修复 Google 文件跳到父目录/Download、「更多打开方式…」因 ClipData 授权异常而无反应的问题。"
-    },
-    {
-      "version": "1.6.13",
-      "versionCode": 1006013999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.13/OWL-1.6.13.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 71953243,
-      "sha256": "db12c111c6ae61cc1dcd40c133bb6fefc5efd5cec6fa2b57b882644d9e0369ba",
-      "date": "2026-12-26",
-      "publishedAt": 1798221144469,
-      "notes": "更新内容：本地导入改用系统文件选择器；模组/地图增加「打开本地」，版本页打开统一虚拟工作根目录；模组名改读 mod.json 的 name 或 name_cz/cn/zh 中文本地化字段；地图仅 map.wbox/map.wbax/map.json 即完整，meta 缺失不再标残缺，移除月份徽标；封面缓存不再被当成下载任务，在线任务列表可收起/展开；同名本体/DLC 默认下载优先本体、安装目录与状态按 GUID 隔离防止覆盖；下载中心历史操作布局修复；NML 安装按钮改为黄色；NML 新增 Gitee 国内镜像（优先）并保留内容源/GitHub 兜底。"
-    },
-    {
-      "version": "1.6.12",
-      "versionCode": 1006012999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.12/OWL-1.6.12.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 71948007,
-      "sha256": "b16cdacbd34518b4364c6cdc97c5e5fc17ccd41c164f578ec731b33b67b228f0",
-      "date": "2026-12-25",
-      "publishedAt": 1798186596522,
-      "notes": "更新内容：修复 1.6.11 设置/关于页仍显示 1.6.10 的问题（1.6.11 打包时原生库未重编，内嵌前端停留在旧版本）。本版重新完整编译，内置版本号与 APK 版本统一为 1.6.12。包含独立在线下载页（模组/地图/游戏版本分开）、五项底部导航、多模组合集导入、本地图标/清理编译缓存、旧编译缓存失效、小服务器线路等全部更新。"
-    },
-    {
-      "version": "1.6.11",
-      "versionCode": 1006011999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.11/OWL-1.6.11.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.11/OWL-1.6.11.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 71948171,
-      "sha256": "5b54995078b269253f8ca4d900c71d0e42406b4eab4274aeb9a5b602c0f22daf",
-      "date": "2026-12-25",
-      "publishedAt": 1798182036502,
-      "notes": "更新内容：新增独立「在线下载」页，模组、地图、游戏版本分开显示与下载；底部转盘改为「版本 / 模组 / 地图 / 设置 / 启动」五项胶囊底栏，版本、模组、地图页统一提供本地导入、在线下载、打开目录、刷新；支持多模组合集包全部导入、读取 mod.json 本地图标、单模组清理编译缓存，并修复删除或覆盖模组后旧编译缓存残留；新增小服务器 sm1 / sm1_api2 线路。"
-    },
-    {
-      "version": "1.6.10",
-      "versionCode": 1006010999,
-      "url": "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.10/OWL-1.6.10.apk",
-      "urls": [
-        "https://gitee.com/gear-jake/owl-update/releases/download/v1.6.10/OWL-1.6.10.apk"
-      ],
-      "altUrls": [
-        "https://wwbkb.lanzouu.com/s/owl"
-      ],
-      "size": 71931067,
-      "sha256": "4f47982f46d7476935d5ae955f650565026ab8b2bbd04ddf59a357419b8b0dc5",
-      "date": "2026-12-21",
-      "publishedAt": 1797865841249,
-      "notes": "首次启动解包提速约 2 倍（多线程复制 Unity 数据）；启动等待界面显示实时进度、已等待时间和后台日志。"
     }
   ],
-  "sig": "G7ZiPkwDlUxP5m2lPOyaniINPZc3GxuqZCmjvxEDNH8OW2cNRzqjrp3OrXCj2QcZ1Xqviv1UFUcO8DgOGwlR1O4VKZSdLl4y0X4J4HiYcvq3RyGtjpaxzRUhdOuAMQf5dglyUH94JZcUDoh2B4GIqXqvtwuxm+LsELVt3rdtBb0Ihn7ieSfOAjkO3cWL+TrORNVh020i9cdkl8lxURn4mhL8zNWmR/jhk0TC/IiPYJx+8FdFggzYFsJezvn8/XRb9NVE/qAgB7UtjqCldM5xDNFkKS8nAFiCorSSMZhIJLEIleHpqLT/4m58fMNpIEyfVB22U34OQQkNITVI8cVWig=="
+  "sig": "DO1E8JbIDd/eqT9yAQBo8wJIq3wDF+m0/oRZE1oCZAiixDA+UrIbCYB/GJ66CTkBat+nQPdHe90wyWW5eQFpGrc8YEwTethZqgnzW3Da0+xW9p0Ut+Zje9l0OlDbd89RBEDna2ZkdU2BjwY6HS/j3fpcggZBIP7C02STuxJWj3CMfN6VlxRYFLg7LyH71SkM8iq6tnZYkVANyINdDKjCc6uf8Lc4cWtFpoF8m3KAww0OmsRtHU4NnXYstCn7t3lmjn+owuBhsBTwa4VAU9RRFsNj8LKMgKrE7Gzy0JXPttn7aFYrR6dEt9f8xkO1Sj7FBVnS1SyXcdMQaXKAIdDfNw=="
 }
